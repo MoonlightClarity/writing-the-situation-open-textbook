@@ -1,0 +1,67 @@
+{
+ "slug": "ws04",
+ "type": "form",
+ "title": "Paragraph workshop",
+ "instructions": "Write the four parts in separate boxes, then paste them into a single paragraph at the bottom. The Check buttons look for structure, not for quality.",
+ "fields": [
+  {
+   "id": "job",
+   "label": "The job of this paragraph, in one sentence",
+   "kind": "textarea",
+   "rows": 2,
+   "check": {
+    "minWords": 5
+   }
+  },
+  {
+   "id": "topic",
+   "label": "1. Topic sentence (the controlling idea)",
+   "kind": "textarea",
+   "rows": 2,
+   "check": {
+    "minWords": 5
+   }
+  },
+  {
+   "id": "support",
+   "label": "2. Support (with its location)",
+   "kind": "textarea",
+   "rows": 3,
+   "check": {
+    "minWords": 8
+   }
+  },
+  {
+   "id": "explain",
+   "label": "3. Explanation (what the support means)",
+   "kind": "textarea",
+   "rows": 4,
+   "check": {
+    "minWords": 12,
+    "overlapWith": {
+     "field": "support",
+     "min": 1
+    }
+   }
+  },
+  {
+   "id": "link",
+   "label": "4. Link to the next paragraph",
+   "kind": "textarea",
+   "rows": 2,
+   "check": {
+    "minWords": 4
+   }
+  },
+  {
+   "id": "full",
+   "label": "The complete paragraph (150-250 words)",
+   "kind": "textarea",
+   "rows": 10,
+   "check": {
+    "minWords": 120,
+    "maxWords": 320
+   }
+  }
+ ]
+}

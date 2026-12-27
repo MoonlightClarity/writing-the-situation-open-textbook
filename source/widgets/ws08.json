@@ -1,0 +1,119 @@
+{
+ "slug": "ws08",
+ "type": "form",
+ "title": "Source evaluator and annotation",
+ "instructions": "Run the five evaluation questions on each source, then write the five-part annotation. Record the citation data while you are reading.",
+ "fields": [
+  {
+   "id": "src1",
+   "label": "Source 1 — citation (author, title, container, date, location)",
+   "kind": "textarea",
+   "rows": 3,
+   "check": {
+    "minWords": 10,
+    "requiresYear": true
+   }
+  },
+  {
+   "id": "src1type",
+   "label": "Source 1 — type (primary, secondary, or tertiary) and why",
+   "kind": "textarea",
+   "rows": 2
+  },
+  {
+   "id": "src1eval",
+   "label": "Source 1 — currency, relevance, authority, accuracy, purpose",
+   "kind": "textarea",
+   "rows": 4,
+   "check": {
+    "minWords": 12
+   }
+  },
+  {
+   "id": "src1ann",
+   "label": "Source 1 — annotation: question, claim, evidence with location, limitation, use in your essay",
+   "kind": "textarea",
+   "rows": 7,
+   "check": {
+    "minWords": 40
+   }
+  },
+  {
+   "id": "src2",
+   "label": "Source 2 — citation",
+   "kind": "textarea",
+   "rows": 3,
+   "check": {
+    "minWords": 10,
+    "requiresYear": true
+   }
+  },
+  {
+   "id": "src2type",
+   "label": "Source 2 — type and why",
+   "kind": "textarea",
+   "rows": 2
+  },
+  {
+   "id": "src2eval",
+   "label": "Source 2 — currency, relevance, authority, accuracy, purpose",
+   "kind": "textarea",
+   "rows": 4,
+   "check": {
+    "minWords": 12
+   }
+  },
+  {
+   "id": "src2ann",
+   "label": "Source 2 — annotation",
+   "kind": "textarea",
+   "rows": 7,
+   "check": {
+    "minWords": 40
+   }
+  },
+  {
+   "id": "src3",
+   "label": "Source 3 — citation",
+   "kind": "textarea",
+   "rows": 3,
+   "check": {
+    "minWords": 10,
+    "requiresYear": true
+   }
+  },
+  {
+   "id": "src3type",
+   "label": "Source 3 — type and why",
+   "kind": "textarea",
+   "rows": 2
+  },
+  {
+   "id": "src3eval",
+   "label": "Source 3 — currency, relevance, authority, accuracy, purpose",
+   "kind": "textarea",
+   "rows": 4,
+   "check": {
+    "minWords": 12
+   }
+  },
+  {
+   "id": "src3ann",
+   "label": "Source 3 — annotation",
+   "kind": "textarea",
+   "rows": 7,
+   "check": {
+    "minWords": 40
+   }
+  },
+  {
+   "id": "gap",
+   "label": "The gap your essay can name: what none of these sources shows",
+   "kind": "textarea",
+   "rows": 3,
+   "check": {
+    "minWords": 8
+   }
+  }
+ ]
+}

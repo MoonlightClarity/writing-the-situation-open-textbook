@@ -1,0 +1,152 @@
+{
+ "slug": "ws03-check",
+ "type": "mc",
+ "title": "Check your understanding: organization",
+ "instructions": "Answer each question, then read the explanation — including for the ones you got right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "An essay tracing how a budget error produced a service cut is organized by:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Chronological"
+    },
+    {
+     "id": "b",
+     "text": "Cause and effect"
+    },
+    {
+     "id": "c",
+     "text": "Spatial"
+    },
+    {
+     "id": "d",
+     "text": "Problem and solution"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The reasoning asks what caused what, which is cause and effect."
+  },
+  {
+   "id": "q2",
+   "prompt": "The right-hand column of a working outline holds:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Word counts"
+    },
+    {
+     "id": "b",
+     "text": "Reasons for the order and links between evidence and claims"
+    },
+    {
+     "id": "c",
+     "text": "The bibliography"
+    },
+    {
+     "id": "d",
+     "text": "The introduction"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Reasons and links are what turn a list into an argument map."
+  },
+  {
+   "id": "q3",
+   "prompt": "A seam between two paragraphs is weak when:",
+   "options": [
+    {
+     "id": "a",
+     "text": "The transition word is \"however\""
+    },
+    {
+     "id": "b",
+     "text": "You cannot name the logical relationship between them"
+    },
+    {
+     "id": "c",
+     "text": "The paragraphs are different lengths"
+    },
+    {
+     "id": "d",
+     "text": "The second paragraph begins with a name"
+    }
+   ],
+   "answer": "b",
+   "explanation": "If the relationship is not nameable, the transition is decoration and the order is arbitrary."
+  },
+  {
+   "id": "q4",
+   "prompt": "Evidence with no warrant is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Strong support"
+    },
+    {
+     "id": "b",
+     "text": "An assertion sitting next to a fact"
+    },
+    {
+     "id": "c",
+     "text": "A concession"
+    },
+    {
+     "id": "d",
+     "text": "A summary"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The reader must supply the reasoning, and many readers will not."
+  },
+  {
+   "id": "q5",
+   "prompt": "Where should the strongest objection appear?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Only in the conclusion"
+    },
+    {
+     "id": "b",
+     "text": "Where a reader would raise it"
+    },
+    {
+     "id": "c",
+     "text": "In the title"
+    },
+    {
+     "id": "d",
+     "text": "Not at all, if the essay is confident"
+    }
+   ],
+   "answer": "b",
+   "explanation": "An objection met late reads as an afterthought; one met too early interrupts before the reader knows the claim."
+  },
+  {
+   "id": "q6",
+   "prompt": "An outline whose parts have no stated reasons most often produces:",
+   "options": [
+    {
+     "id": "a",
+     "text": "A stronger essay"
+    },
+    {
+     "id": "b",
+     "text": "A draft whose order must be rebuilt later"
+    },
+    {
+     "id": "c",
+     "text": "A shorter essay"
+    },
+    {
+     "id": "d",
+     "text": "A better introduction"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Without reasons, the order is inherited by habit and usually fails when the argument is complicated."
+  }
+ ]
+}

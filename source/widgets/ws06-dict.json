@@ -1,0 +1,66 @@
+{
+ "slug": "ws06-dict",
+ "type": "match",
+ "title": "Diction sort: register, precision, concreteness",
+ "instructions": "Match each word or phrase on the left to the effect it produces on the right. Some effects are close; pick the one the phrase actually signals.",
+ "left": [
+  {
+   "id": "l1",
+   "text": "\"utilize\""
+  },
+  {
+   "id": "l2",
+   "text": "\"ask\""
+  },
+  {
+   "id": "l3",
+   "text": "\"in regards to\""
+  },
+  {
+   "id": "l4",
+   "text": "\"the route at night\""
+  },
+  {
+   "id": "l5",
+   "text": "\"a number of riders\""
+  },
+  {
+   "id": "l6",
+   "text": "\"crucial\""
+  }
+ ],
+ "right": [
+  {
+   "id": "r1",
+   "text": "Latinate formality that is usually longer and less clear"
+  },
+  {
+   "id": "r2",
+   "text": "Plain, direct closeness to the reader"
+  },
+  {
+   "id": "r3",
+   "text": "A nonstandard phrase that sounds formal without being standard"
+  },
+  {
+   "id": "r4",
+   "text": "Concrete imagery a reader can picture"
+  },
+  {
+   "id": "r5",
+   "text": "Vagueness: an unspecified quantity"
+  },
+  {
+   "id": "r6",
+   "text": "Precision and intensity that \"very important\" would weaken"
+  }
+ ],
+ "pairs": {
+  "l1": "r1",
+  "l2": "r2",
+  "l3": "r3",
+  "l4": "r4",
+  "l5": "r5",
+  "l6": "r6"
+ }
+}

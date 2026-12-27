@@ -1,0 +1,128 @@
+{
+ "slug": "ch10-check",
+ "type": "mc",
+ "title": "Check your understanding: argument and persuasion",
+ "instructions": "Choose the best answer. After you answer, the explanation appears — read it even when you were right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "The warrant in an argument is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "The evidence itself"
+    },
+    {
+     "id": "b",
+     "text": "The reasoning that makes the evidence relevant to the claim"
+    },
+    {
+     "id": "c",
+     "text": "The counterargument"
+    },
+    {
+     "id": "d",
+     "text": "The introduction"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The warrant is the bridge: the reason the fact counts as support."
+  },
+  {
+   "id": "q2",
+   "prompt": "\"Thirty-eight of 62 surveyed riders said they use the route after 8 p.m.\" can support:",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"All county riders depend on the route.\""
+    },
+    {
+     "id": "b",
+     "text": "\"Evening use of the route is substantial in our March survey.\""
+    },
+    {
+     "id": "c",
+     "text": "\"The council was wrong to count trips.\""
+    },
+    {
+     "id": "d",
+     "text": "\"Route 14 will be cut.\""
+    }
+   ],
+   "answer": "b",
+   "explanation": "The claim must stay inside the limits of the evidence: a March survey of 62 riders."
+  },
+  {
+   "id": "q3",
+   "prompt": "A concession is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "An admission that part of an objection is true"
+    },
+    {
+     "id": "b",
+     "text": "A weaker version of your own claim"
+    },
+    {
+     "id": "c",
+     "text": "A quotation"
+    },
+    {
+     "id": "d",
+     "text": "A topic sentence"
+    }
+   ],
+   "answer": "a",
+   "explanation": "Conceding a true part of an objection makes the rebuttal stronger, not weaker."
+  },
+  {
+   "id": "q4",
+   "prompt": "\"Students should be allowed to use their phones during class because phones help them.\" relies on:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ethos"
+    },
+    {
+     "id": "b",
+     "text": "Logos"
+    },
+    {
+     "id": "c",
+     "text": "Pathos"
+    },
+    {
+     "id": "d",
+     "text": "A steel man"
+    }
+   ],
+   "answer": "c",
+   "explanation": "It appeals to feeling rather than reasoning or evidence; the claim about helping is asserted, not shown."
+  },
+  {
+   "id": "q5",
+   "prompt": "The steelman test asks you to:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Refute an argument as many ways as possible"
+    },
+    {
+     "id": "b",
+     "text": "State the opponent's strongest version before responding"
+    },
+    {
+     "id": "c",
+     "text": "Avoid personal attacks"
+    },
+    {
+     "id": "d",
+     "text": "Use three sources"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Only a fairly stated objection can be answered fairly; weak versions invite the reader to distrust your whole argument."
+  }
+ ]
+}

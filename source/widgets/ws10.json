@@ -1,0 +1,95 @@
+{
+ "slug": "ws10",
+ "type": "form",
+ "title": "Portfolio ledger and revision plan",
+ "instructions": "Enter the word counts for each artifact. The tool totals them against the course target, then you can write the reflection and set your freeze criterion.",
+ "sum": {
+  "fields": [
+   "w1",
+   "w2",
+   "w3",
+   "w4",
+   "w5"
+  ],
+  "label": "Total words across the portfolio",
+  "target": 5000
+ },
+ "fields": [
+  {
+   "id": "w1",
+   "label": "Exploratory journal",
+   "kind": "number",
+   "check": {
+    "minWords": 0
+   }
+  },
+  {
+   "id": "w2",
+   "label": "Reflective or analysis essay",
+   "kind": "number",
+   "check": {
+    "minWords": 0
+   }
+  },
+  {
+   "id": "w3",
+   "label": "Research-based argument essay",
+   "kind": "number",
+   "check": {
+    "minWords": 0
+   }
+  },
+  {
+   "id": "w4",
+   "label": "Annotated bibliography and citation clinic",
+   "kind": "number",
+   "check": {
+    "minWords": 0
+   }
+  },
+  {
+   "id": "w5",
+   "label": "Reports, memos, and workshop artifacts",
+   "kind": "number",
+   "check": {
+    "minWords": 0
+   }
+  },
+  {
+   "id": "change",
+   "label": "Reflection: what changed in your writing, and the specific practice that produced the change",
+   "kind": "textarea",
+   "rows": 5,
+   "check": {
+    "minWords": 30
+   }
+  },
+  {
+   "id": "next",
+   "label": "Reflection: the one practice you will keep next semester",
+   "kind": "textarea",
+   "rows": 2,
+   "check": {
+    "minWords": 8
+   }
+  },
+  {
+   "id": "plan",
+   "label": "Revision plan: what each pass will change in each paper",
+   "kind": "textarea",
+   "rows": 6,
+   "check": {
+    "minWords": 30
+   }
+  },
+  {
+   "id": "freeze",
+   "label": "Your freeze criterion, written before the final pass",
+   "kind": "textarea",
+   "rows": 3,
+   "check": {
+    "minWords": 20
+   }
+  }
+ ]
+}

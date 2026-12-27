@@ -1,0 +1,53 @@
+{
+ "slug": "ws06",
+ "type": "form",
+ "title": "Style pass",
+ "instructions": "Paste one paragraph, run the four passes, and keep both versions. The word count tells you how much the compression pass removed.",
+ "fields": [
+  {
+   "id": "before",
+   "label": "Before: the original paragraph",
+   "kind": "textarea",
+   "rows": 8,
+   "check": {
+    "minWords": 40
+   }
+  },
+  {
+   "id": "purpose",
+   "label": "Pass 1 — the purpose sentence (what this paragraph does for the reader)",
+   "kind": "textarea",
+   "rows": 2,
+   "check": {
+    "minWords": 5
+   }
+  },
+  {
+   "id": "cut",
+   "label": "Pass 2 — phrases you cut, and why",
+   "kind": "textarea",
+   "rows": 4
+  },
+  {
+   "id": "concrete",
+   "label": "Pass 3 — the abstract sentence you replaced with a concrete detail",
+   "kind": "textarea",
+   "rows": 3
+  },
+  {
+   "id": "actors",
+   "label": "Pass 4 — sentences where you named the actor instead of hiding it",
+   "kind": "textarea",
+   "rows": 3
+  },
+  {
+   "id": "after",
+   "label": "After: the revised paragraph",
+   "kind": "textarea",
+   "rows": 8,
+   "check": {
+    "minWords": 30
+   }
+  }
+ ]
+}

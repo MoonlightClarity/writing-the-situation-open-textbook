@@ -1,0 +1,152 @@
+{
+ "slug": "ws10-check",
+ "type": "mc",
+ "title": "Check your understanding: the portfolio",
+ "instructions": "Answer each question, then read the explanation, including for the ones you got right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "A portfolio is graded on:",
+   "options": [
+    {
+     "id": "a",
+     "text": "The number of pages"
+    },
+    {
+     "id": "b",
+     "text": "Evidence of decisions and revision"
+    },
+    {
+     "id": "c",
+     "text": "The polish of the final drafts"
+    },
+    {
+     "id": "d",
+     "text": "The number of sources"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Decisions are the subject of the course; a stack of final drafts shows an outcome, not a method."
+  },
+  {
+   "id": "q2",
+   "prompt": "Which artifact belongs in a process portfolio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Only the final copy of each paper"
+    },
+    {
+     "id": "b",
+     "text": "Abandoned prewriting pages, drafts, comments, and revision memos"
+    },
+    {
+     "id": "c",
+     "text": "Only the best paragraph you wrote"
+    },
+    {
+     "id": "d",
+     "text": "A printout of the rubric"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The abandoned pages are evidence of how you chose; without them, the portfolio shows only outcomes."
+  },
+  {
+   "id": "q3",
+   "prompt": "The reflective memo is strongest when it names:",
+   "options": [
+    {
+     "id": "a",
+     "text": "A feeling about the course"
+    },
+    {
+     "id": "b",
+     "text": "A specific practice that changed and what produced it"
+    },
+    {
+     "id": "c",
+     "text": "Your grade"
+    },
+    {
+     "id": "d",
+     "text": "The readings you liked"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Naming the practice makes the change transferable; naming a feeling does not."
+  },
+  {
+   "id": "q4",
+   "prompt": "A freeze criterion should be written:",
+   "options": [
+    {
+     "id": "a",
+     "text": "After the final revision, to describe it"
+    },
+    {
+     "id": "b",
+     "text": "Before the final revision, to stop it"
+    },
+    {
+     "id": "c",
+     "text": "In the conclusion of the essay"
+    },
+    {
+     "id": "d",
+     "text": "Only if you are behind"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Writing it first prevents the endless final pass that damages good work as often as it improves it."
+  },
+  {
+   "id": "q5",
+   "prompt": "The revision memo's third section is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "A list of every change"
+    },
+    {
+     "id": "b",
+     "text": "What you did not change, and why"
+    },
+    {
+     "id": "c",
+     "text": "The bibliography"
+    },
+    {
+     "id": "d",
+     "text": "The word count"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Declining a reviewer's suggestion with a reason demonstrates judgment, which is the point."
+  },
+  {
+   "id": "q6",
+   "prompt": "A portfolio presentation is best used to show:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Your best sentences read aloud"
+    },
+    {
+     "id": "b",
+     "text": "The situation, the problem, the decision that changed the essay, and what you would do differently"
+    },
+    {
+     "id": "c",
+     "text": "A slideshow of every page"
+    },
+    {
+     "id": "d",
+     "text": "The instructor's comments"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The walkthrough is where the portfolio becomes visible as reasoning rather than as a stack of pages."
+  }
+ ]
+}

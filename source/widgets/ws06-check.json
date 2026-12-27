@@ -1,0 +1,152 @@
+{
+ "slug": "ws06-check",
+ "type": "mc",
+ "title": "Check your understanding: style",
+ "instructions": "Answer each question, then read the explanation — including for the ones you got right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "Which word is the plainest choice in a sentence about cost?",
+   "options": [
+    {
+     "id": "a",
+     "text": "utilize"
+    },
+    {
+     "id": "b",
+     "text": "use"
+    },
+    {
+     "id": "c",
+     "text": "employ"
+    },
+    {
+     "id": "d",
+     "text": "utilize the resources of"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Plain and short; the others add length without adding meaning."
+  },
+  {
+   "id": "q2",
+   "prompt": "\"At this point in time, the council has decided.\" The best edit is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"At this point in time, the council has made its decision.\""
+    },
+    {
+     "id": "b",
+     "text": "\"The council has decided.\""
+    },
+    {
+     "id": "c",
+     "text": "\"Currently, the council has decided.\""
+    },
+    {
+     "id": "d",
+     "text": "\"The council has now decided, at this point in time.\""
+    }
+   ],
+   "answer": "b",
+   "explanation": "The phrase is pure filler. Cutting it leaves the sentence doing its work sooner."
+  },
+  {
+   "id": "q3",
+   "prompt": "A nominalization is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "A word that names an action used as a noun"
+    },
+    {
+     "id": "b",
+     "text": "A very long word"
+    },
+    {
+     "id": "c",
+     "text": "A word with three syllables"
+    },
+    {
+     "id": "d",
+     "text": "A word used in formal writing"
+    }
+   ],
+   "answer": "a",
+   "explanation": "Turning a verb into a noun usually requires a weak verb to carry the action back."
+  },
+  {
+   "id": "q4",
+   "prompt": "Register means:",
+   "options": [
+    {
+     "id": "a",
+     "text": "The length of your paragraphs"
+    },
+    {
+     "id": "b",
+     "text": "The range of language and behavior a situation expects"
+    },
+    {
+     "id": "c",
+     "text": "Your vocabulary size"
+    },
+    {
+     "id": "d",
+     "text": "The font you choose"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Register is social: what counts as appropriate behavior and language in a situation."
+  },
+  {
+   "id": "q5",
+   "prompt": "Which sentence has the strongest register match for a formal academic essay?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"This paper will explore the topic of service learning.\""
+    },
+    {
+     "id": "b",
+     "text": "\"Service learning converts a civic obligation into a bureaucratic checkpoint.\""
+    },
+    {
+     "id": "c",
+     "text": "\"Service learning is super important, and I think it's cool.\""
+    },
+    {
+     "id": "d",
+     "text": "\"In regards to service learning, there are many things to consider.\""
+    }
+   ],
+   "answer": "b",
+   "explanation": "It makes a claim in a formal register without filler or a roadmap."
+  },
+  {
+   "id": "q6",
+   "prompt": "\"Very important\" should be replaced because:",
+   "options": [
+    {
+     "id": "a",
+     "text": "It is grammatically wrong"
+    },
+    {
+     "id": "b",
+     "text": "The adverb weakens the adjective instead of strengthening it"
+    },
+    {
+     "id": "c",
+     "text": "It is too informal"
+    },
+    {
+     "id": "d",
+     "text": "It is redundant with the noun"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Adverbs of degree dilute adjectives. Choose the precise stronger adjective instead."
+  }
+ ]
+}

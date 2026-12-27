@@ -1,0 +1,104 @@
+{
+ "slug": "ch01-check",
+ "type": "mc",
+ "title": "Check your understanding: the writing situation",
+ "instructions": "Choose the best answer. After you answer, the explanation appears — read it even when you were right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "Which element of the rhetorical situation tells you what the writing is meant to do?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Audience"
+    },
+    {
+     "id": "b",
+     "text": "Purpose"
+    },
+    {
+     "id": "c",
+     "text": "Context"
+    },
+    {
+     "id": "d",
+     "text": "Genre"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Purpose names the act: to inform, explain, analyze, argue, or narrate. Everything else follows from it."
+  },
+  {
+   "id": "q2",
+   "prompt": "A professor assigns a 1,200-word response to a public draft policy. Which element most often decides what evidence you include?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Genre"
+    },
+    {
+     "id": "b",
+     "text": "Voice"
+    },
+    {
+     "id": "c",
+     "text": "Audience"
+    },
+    {
+     "id": "d",
+     "text": "Deadline"
+    }
+   ],
+   "answer": "c",
+   "explanation": "The audience determines what the reader already knows and can check, so it decides the evidence and how much of it must be shown."
+  },
+  {
+   "id": "q3",
+   "prompt": "Which statement about genre is accurate?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A genre is the same as a topic area."
+    },
+    {
+     "id": "b",
+     "text": "A genre is a set of conventions a recurring situation produces."
+    },
+    {
+     "id": "c",
+     "text": "A genre only describes length."
+    },
+    {
+     "id": "d",
+     "text": "Genres never change between contexts."
+    }
+   ],
+   "answer": "b",
+   "explanation": "A genre is a recognizable social act with settled conventions — shape, tone, evidence, and length — that readers rely on."
+  },
+  {
+   "id": "q4",
+   "prompt": "\"I\" is a normal voice in which of these?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A formal research essay"
+    },
+    {
+     "id": "b",
+     "text": "A conference paper"
+    },
+    {
+     "id": "c",
+     "text": "A published op-ed"
+    },
+    {
+     "id": "d",
+     "text": "A grant application"
+    }
+   ],
+   "answer": "c",
+   "explanation": "Public genres welcome a speaking author. Academic genres usually expect an impersonal or limited first person."
+  }
+ ]
+}

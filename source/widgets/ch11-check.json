@@ -1,0 +1,104 @@
+{
+ "slug": "ch11-check",
+ "type": "mc",
+ "title": "Check your understanding: research and sources",
+ "instructions": "Choose the best answer. After you answer, the explanation appears — read it even when you were right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "A council's published minutes are:",
+   "options": [
+    {
+     "id": "a",
+     "text": "A primary source"
+    },
+    {
+     "id": "b",
+     "text": "A secondary source"
+    },
+    {
+     "id": "c",
+     "text": "A tertiary source"
+    },
+    {
+     "id": "d",
+     "text": "Not a source at all"
+    }
+   ],
+   "answer": "a",
+   "explanation": "The minutes are the original record of what the council said and did."
+  },
+  {
+   "id": "q2",
+   "prompt": "Lateral reading means:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reading across the page instead of down it"
+    },
+    {
+     "id": "b",
+     "text": "Leaving the source to check its publisher, funding, and reputation"
+    },
+    {
+     "id": "c",
+     "text": "Reading only the abstract"
+    },
+    {
+     "id": "d",
+     "text": "Reading a source twice"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The habit is to investigate the source itself before trusting what it says."
+  },
+  {
+   "id": "q3",
+   "prompt": "A source written to persuade is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Automatically unusable"
+    },
+    {
+     "id": "b",
+     "text": "Unusable unless it is a primary source"
+    },
+    {
+     "id": "c",
+     "text": "Usable when you know its purpose and can separate what it shows from what it argues"
+    },
+    {
+     "id": "d",
+     "text": "Only usable in an op-ed"
+    }
+   ],
+   "answer": "c",
+   "explanation": "Purpose is not automatically bias. It becomes a problem when the reader is not told."
+  },
+  {
+   "id": "q4",
+   "prompt": "Synthesis produces:",
+   "options": [
+    {
+     "id": "a",
+     "text": "A shorter version of one source"
+    },
+    {
+     "id": "b",
+     "text": "A list of source summaries"
+    },
+    {
+     "id": "c",
+     "text": "An understanding that combines sources and that no single source states"
+    },
+    {
+     "id": "d",
+     "text": "A quotation"
+    }
+   ],
+   "answer": "c",
+   "explanation": "Synthesis is the relationship across sources; it is usually the most valuable sentence in a research essay."
+  }
+ ]
+}

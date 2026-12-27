@@ -1,0 +1,106 @@
+{
+ "slug": "ws02",
+ "type": "form",
+ "title": "Thesis workshop",
+ "instructions": "Write three candidates, diagnose each, rebuild the weakest, and then write the rationale. The Check buttons report on what is present, not on whether your claim is good — that judgment is still yours.",
+ "fields": [
+  {
+   "id": "t1",
+   "label": "Candidate thesis 1",
+   "kind": "textarea",
+   "rows": 2,
+   "check": {
+    "minWords": 6,
+    "anyOfWords": [
+     "should",
+     "must",
+     "needs",
+     "requires",
+     "causes",
+     "outpaces",
+     "fails",
+     "argues",
+     "is not",
+     "depends",
+     "improves",
+     "reduces",
+     "increases",
+     "makes"
+    ]
+   }
+  },
+  {
+   "id": "t2",
+   "label": "Candidate thesis 2",
+   "kind": "textarea",
+   "rows": 2,
+   "check": {
+    "minWords": 6
+   }
+  },
+  {
+   "id": "t3",
+   "label": "Candidate thesis 3",
+   "kind": "textarea",
+   "rows": 2,
+   "check": {
+    "minWords": 6
+   }
+  },
+  {
+   "id": "scope",
+   "label": "The scope of your chosen thesis: for whom, under what conditions",
+   "kind": "textarea",
+   "rows": 2,
+   "check": {
+    "minWords": 3
+   }
+  },
+  {
+   "id": "reason",
+   "label": "The reason: why the claim matters for that scope",
+   "kind": "textarea",
+   "rows": 3,
+   "check": {
+    "minWords": 8
+   }
+  },
+  {
+   "id": "objection",
+   "label": "The strongest objection a reader could raise",
+   "kind": "textarea",
+   "rows": 2,
+   "check": {
+    "minWords": 5
+   }
+  },
+  {
+   "id": "rationale",
+   "label": "Rationale (120 words): why this candidate over the others",
+   "kind": "textarea",
+   "rows": 6,
+   "check": {
+    "minWords": 60,
+    "maxWords": 200
+   }
+  },
+  {
+   "id": "sub1",
+   "label": "Subclaim 1",
+   "kind": "textarea",
+   "rows": 2
+  },
+  {
+   "id": "sub2",
+   "label": "Subclaim 2",
+   "kind": "textarea",
+   "rows": 2
+  },
+  {
+   "id": "sub3",
+   "label": "Subclaim 3 (optional)",
+   "kind": "textarea",
+   "rows": 2
+  }
+ ]
+}

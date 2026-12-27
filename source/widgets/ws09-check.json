@@ -1,0 +1,200 @@
+{
+ "slug": "ws09-check",
+ "type": "mc",
+ "title": "Check your understanding: citation and integrity",
+ "instructions": "Answer each question, then read the explanation, including for the ones you got right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "In MLA 9, the container of a web page is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "The website on which it appears"
+    },
+    {
+     "id": "b",
+     "text": "The author"
+    },
+    {
+     "id": "c",
+     "text": "The topic"
+    },
+    {
+     "id": "d",
+     "text": "The URL alone"
+    }
+   ],
+   "answer": "a",
+   "explanation": "The container is the larger work that holds the source: the site, the journal, the book."
+  },
+  {
+   "id": "q2",
+   "prompt": "A three-author source is cited in text as:",
+   "options": [
+    {
+     "id": "a",
+     "text": "(Kowalski, Idris, and Vance 55)"
+    },
+    {
+     "id": "b",
+     "text": "(Kowalski et al. 55)"
+    },
+    {
+     "id": "c",
+     "text": "(Kowalski 55)"
+    },
+    {
+     "id": "d",
+     "text": "(et al.)"
+    }
+   ],
+   "answer": "b",
+   "explanation": "MLA uses the first author's name plus et al. for three or more authors."
+  },
+  {
+   "id": "q3",
+   "prompt": "Which pair of entries is correctly alphabetized by author?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ward first, then Idris"
+    },
+    {
+     "id": "b",
+     "text": "Idiris first, then Ward"
+    },
+    {
+     "id": "c",
+     "text": "Alphabetize by title instead"
+    },
+    {
+     "id": "d",
+     "text": "Order by date"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Alphabetize by the first author's last name, using the same rule for every entry."
+  },
+  {
+   "id": "q4",
+   "prompt": "Common knowledge requires a citation:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Never"
+    },
+    {
+     "id": "b",
+     "text": "Only in a formal paper"
+    },
+    {
+     "id": "c",
+     "text": "When the fact is surprising"
+    },
+    {
+     "id": "d",
+     "text": "Always"
+    }
+   ],
+   "answer": "a",
+   "explanation": "Facts a reader in the field could know without looking them up do not need citation, though citing is always safe."
+  },
+  {
+   "id": "q5",
+   "prompt": "Which sentence is an analysis rather than a summary?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The council adopted the measure in March."
+    },
+    {
+     "id": "b",
+     "text": "The council's measure counts riders per hour, which is why the two evening stops looked expensive."
+    },
+    {
+     "id": "c",
+     "text": "The council adopted a measure in March."
+    },
+    {
+     "id": "d",
+     "text": "The measure was adopted."
+    }
+   ],
+   "answer": "b",
+   "explanation": "It states what the fact means for the argument; that is the move that makes research an argument."
+  },
+  {
+   "id": "q6",
+   "prompt": "Accidental plagiarism is best described as:",
+   "options": [
+    {
+     "id": "a",
+     "text": "A deliberate act of dishonesty"
+    },
+    {
+     "id": "b",
+     "text": "A technical failure of citation practice"
+    },
+    {
+     "id": "c",
+     "text": "A legal offense"
+    },
+    {
+     "id": "d",
+     "text": "The same as copying an essay"
+    }
+   ],
+   "answer": "b",
+   "explanation": "It is fixed by technique, which is why this course teaches citation rather than warning about it."
+  },
+  {
+   "id": "q7",
+   "prompt": "A citation you cannot verify should be:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kept with a question mark"
+    },
+    {
+     "id": "b",
+     "text": "Removed from the essay and the works-cited list"
+    },
+    {
+     "id": "c",
+     "text": "Replaced with a similar source you found"
+    },
+    {
+     "id": "d",
+     "text": "Cited to the database instead"
+    }
+   ],
+   "answer": "b",
+   "explanation": "An unverifiable citation is a liability. Narrow the claim instead."
+  },
+  {
+   "id": "q8",
+   "prompt": "An honest disclosure of tool use states:",
+   "options": [
+    {
+     "id": "a",
+     "text": "That a tool was used"
+    },
+    {
+     "id": "b",
+     "text": "The tool, what you used it for, and what you did with the output"
+    },
+    {
+     "id": "c",
+     "text": "Nothing, if the final text is your own"
+    },
+    {
+     "id": "d",
+     "text": "Only that you followed the rules"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Specificity makes the disclosure checkable, which is what makes it useful."
+  }
+ ]
+}

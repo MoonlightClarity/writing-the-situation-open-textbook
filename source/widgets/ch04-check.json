@@ -1,0 +1,104 @@
+{
+ "slug": "ch04-check",
+ "type": "mc",
+ "title": "Check your understanding: paragraphs",
+ "instructions": "Choose the best answer. After you answer, the explanation appears — read it even when you were right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "A topic sentence that reports rather than asserts usually signals that the paragraph is missing:",
+   "options": [
+    {
+     "id": "a",
+     "text": "A link"
+    },
+    {
+     "id": "b",
+     "text": "A controlling idea"
+    },
+    {
+     "id": "c",
+     "text": "A transition"
+    },
+    {
+     "id": "d",
+     "text": "A quotation"
+    }
+   ],
+   "answer": "b",
+   "explanation": "If the topic sentence names a fact instead of an idea, the paragraph has no controlling idea to develop."
+  },
+  {
+   "id": "q2",
+   "prompt": "Which sentence does the work of explanation?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"Thirty-eight of 62 riders said they use the route after 8 p.m.\""
+    },
+    {
+     "id": "b",
+     "text": "\"The council approved the change in April.\""
+    },
+    {
+     "id": "c",
+     "text": "\"Because the agency counts mainly midday trips, the stops look underused.\""
+    },
+    {
+     "id": "d",
+     "text": "\"The survey was published in March.\""
+    }
+   ],
+   "answer": "c",
+   "explanation": "It interprets what the evidence means for the argument; the others report."
+  },
+  {
+   "id": "q3",
+   "prompt": "Coherence is to logic as cohesion is to:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ideas held together in a reasoned order"
+    },
+    {
+     "id": "b",
+     "text": "Mechanical signals between ideas"
+    },
+    {
+     "id": "c",
+     "text": "Word variety"
+    },
+    {
+     "id": "d",
+     "text": "Paragraph length"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Cohesion is the signaling layer: repetition, parallel syntax, and connectives that show the relationships."
+  },
+  {
+   "id": "q4",
+   "prompt": "What does a transition word accomplish?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It fills space between paragraphs."
+    },
+    {
+     "id": "b",
+     "text": "It names the logical relationship between two ideas."
+    },
+    {
+     "id": "c",
+     "text": "It makes the writing sound formal."
+    },
+    {
+     "id": "d",
+     "text": "It shortens the essay."
+    }
+   ],
+   "answer": "b",
+   "explanation": "A transition is a signal of relationship. If you cannot name the relationship, delete it."
+  }
+ ]
+}

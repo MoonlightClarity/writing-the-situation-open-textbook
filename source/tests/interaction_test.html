@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Interaction test harness</title>
+</head>
+<body>
+<h1>Interaction test harness</h1>
+<p>This file is a development harness, not part of the book. It loads the book's own
+engine script and three activity types so that the interactive behaviour can be
+checked in a browser: a multiple-choice drill with authored feedback, a form with
+a word-count check, and the analytic rubric self-scorer.</p>
+<div class="wb" id="wb-t-1" data-slug="t">
+  <p class="wb-title"></p><p class="wb-instructions"></p><div class="wb-body"></div>
+</div>
+<div class="wb" id="wb-f-1" data-slug="f">
+  <p class="wb-title"></p><p class="wb-instructions"></p><div class="wb-body"></div>
+</div>
+<div class="wb" id="wb-s-1" data-slug="s">
+  <p class="wb-title"></p><p class="wb-instructions"></p><div class="wb-body"></div>
+</div>
+<script id="wb-data" type="application/json">
+{"book":"harness",
+ "widgets":{
+  "t":{"slug":"t","type":"mc","title":"Harness drill","instructions":"Pick the right one.",
+       "questions":[{"id":"q1","prompt":"Which is correct?","options":[{"id":"a","text":"Wrong option"},{"id":"b","text":"Right option"}],"answer":"b","explanation":"This is the authored explanation."}]},
+  "f":{"slug":"f","type":"form","title":"Harness form","instructions":"Write at least ten words.",
+       "fields":[{"id":"answer","label":"Your answer","kind":"textarea","rows":4,"check":{"minWords":10}}]},
+  "s":{"slug":"s","type":"scorer","title":"Harness scorer","instructions":"Score it.","maxLevel":4,
+       "criteria":[{"id":"c1","name":"Claim","weight":60,"levels":{"1":"weak","2":"ok","3":"good","4":"strong"}},
+                   {"id":"c2","name":"Evidence","weight":40,"levels":{"1":"weak","2":"ok","3":"good","4":"strong"}}]}
+ },
+ "search":[]}
+</script>
+<script src="../assets_script.js"></script>
+</body>
+</html>

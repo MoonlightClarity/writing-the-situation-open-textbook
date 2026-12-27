@@ -1,0 +1,78 @@
+{
+ "slug": "ws01",
+ "type": "form",
+ "title": "Rhetorical situation worksheet",
+ "instructions": "Fill in the six fields, then write the memo. Use the Check button on each field; it tells you what is still missing.",
+ "fields": [
+  {
+   "id": "verb",
+   "label": "1. The verb in the prompt that names the act (argue, explain, compare, evaluate...)",
+   "kind": "text",
+   "placeholder": "argue",
+   "check": {
+    "minWords": 1
+   }
+  },
+  {
+   "id": "reader",
+   "label": "2. One named reader, and what they already believe",
+   "kind": "textarea",
+   "rows": 3,
+   "check": {
+    "minWords": 8
+   }
+  },
+  {
+   "id": "doubt",
+   "label": "3. What that reader doubts or fears",
+   "kind": "textarea",
+   "rows": 2,
+   "check": {
+    "minWords": 4
+   }
+  },
+  {
+   "id": "context",
+   "label": "4. The context: what is happening, what has already been said, what is at stake",
+   "kind": "textarea",
+   "rows": 4,
+   "check": {
+    "minWords": 12
+   }
+  },
+  {
+   "id": "conventions",
+   "label": "5. Three genre conventions you will keep",
+   "kind": "textarea",
+   "rows": 4,
+   "check": {
+    "minWords": 10
+   }
+  },
+  {
+   "id": "voice",
+   "label": "6. Your voice choice and the reason for it",
+   "kind": "textarea",
+   "rows": 3,
+   "check": {
+    "minWords": 6,
+    "anyOfWords": [
+     "because",
+     "so that",
+     "in order to",
+     "since"
+    ]
+   }
+  },
+  {
+   "id": "memo",
+   "label": "7. Situation memo (150-200 words)",
+   "kind": "textarea",
+   "rows": 9,
+   "check": {
+    "minWords": 120,
+    "maxWords": 280
+   }
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "slug": "ch03-check",
+ "type": "mc",
+ "title": "Check your understanding: thesis and organization",
+ "instructions": "Choose the best answer. After you answer, the explanation appears — read it even when you were right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "Which of these is a thesis rather than a topic?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Campus service learning."
+    },
+    {
+     "id": "b",
+     "text": "Should campuses require service learning?"
+    },
+    {
+     "id": "c",
+     "text": "Service learning is good for students."
+    },
+    {
+     "id": "d",
+     "text": "Service learning in higher education."
+    }
+   ],
+   "answer": "c",
+   "explanation": "It asserts something that can be doubted. The question does not conduct an argument, and the other two name subjects."
+  },
+  {
+   "id": "q2",
+   "prompt": "In T = Claim + Scope + Reason, what does Scope do?",
+   "options": [
+    {
+     "id": "a",
+     "text": "States the position."
+    },
+    {
+     "id": "b",
+     "text": "Names the limits of the claim."
+    },
+    {
+     "id": "c",
+     "text": "Explains why the claim matters."
+    },
+    {
+     "id": "d",
+     "text": "Lists the evidence."
+    }
+   ],
+   "answer": "b",
+   "explanation": "Scope says for whom and under what conditions; the reason explains the consequence."
+  },
+  {
+   "id": "q3",
+   "prompt": "An essay argues that a policy should apply to all undergraduates including nursing students whose placements already provide service. The pattern of organization is best described as:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Chronological"
+    },
+    {
+     "id": "b",
+     "text": "Compare and contrast"
+    },
+    {
+     "id": "c",
+     "text": "Problem and solution"
+    },
+    {
+     "id": "d",
+     "text": "Spatial"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The essay defines the proposal by relating it to an existing comparable practice."
+  },
+  {
+   "id": "q4",
+   "prompt": "In a working outline, the right-hand column should contain:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Word counts"
+    },
+    {
+     "id": "b",
+     "text": "The reason each part comes where it does"
+    },
+    {
+     "id": "c",
+     "text": "Quotations"
+    },
+    {
+     "id": "d",
+     "text": "A list of topics"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Reasons make the order arguable. Without them the outline is a list."
+  }
+ ]
+}

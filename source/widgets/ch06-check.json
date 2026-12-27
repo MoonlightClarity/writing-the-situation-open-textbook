@@ -1,0 +1,128 @@
+{
+ "slug": "ch06-check",
+ "type": "mc",
+ "title": "Check your understanding: sentence boundaries",
+ "instructions": "Choose the best answer. After you answer, the explanation appears — read it even when you were right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "\"Which the students will resist.\" is a:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Run-on"
+    },
+    {
+     "id": "b",
+     "text": "Comma splice"
+    },
+    {
+     "id": "c",
+     "text": "Fragment"
+    },
+    {
+     "id": "d",
+     "text": "Complete sentence"
+    }
+   ],
+   "answer": "c",
+   "explanation": "It has no subject and cannot stand alone; a dependent clause has been punctuated as a sentence."
+  },
+  {
+   "id": "q2",
+   "prompt": "\"The vote is in April, the survey was in March.\" is a:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fragment"
+    },
+    {
+     "id": "b",
+     "text": "Comma splice"
+    },
+    {
+     "id": "c",
+     "text": "Run-on"
+    },
+    {
+     "id": "d",
+     "text": "Parallel structure"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Two complete sentences joined by one comma."
+  },
+  {
+   "id": "q3",
+   "prompt": "Which repair fits \"The stops carry evening riders the agency counts only midday trips.\"",
+   "options": [
+    {
+     "id": "a",
+     "text": "Add a comma after riders."
+    },
+    {
+     "id": "b",
+     "text": "Insert a colon after riders."
+    },
+    {
+     "id": "c",
+     "text": "Make the second clause dependent: \"...riders because the agency counts only midday trips.\""
+    },
+    {
+     "id": "d",
+     "text": "Delete the second clause."
+    }
+   ],
+   "answer": "c",
+   "explanation": "A fused sentence needs a boundary; subordination is the repair that shows the cause relationship."
+  },
+  {
+   "id": "q4",
+   "prompt": "Subordination is a tool for:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Making every sentence equal"
+    },
+    {
+     "id": "b",
+     "text": "Controlling which idea carries the emphasis"
+    },
+    {
+     "id": "c",
+     "text": "Avoiding the passive voice"
+    },
+    {
+     "id": "d",
+     "text": "Making paragraphs shorter"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The main clause carries the emphasis; what you demote changes what the reader remembers."
+  },
+  {
+   "id": "q5",
+   "prompt": "\"The committee reviewed the budget, discussed the fare change, and the decision to delay.\" fails because:",
+   "options": [
+    {
+     "id": "a",
+     "text": "It is a fragment"
+    },
+    {
+     "id": "b",
+     "text": "The series is not parallel"
+    },
+    {
+     "id": "c",
+     "text": "It has two subjects"
+    },
+    {
+     "id": "d",
+     "text": "It contains a comma splice"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The third item breaks the verb pattern. Restore the shared form or split the list."
+  }
+ ]
+}

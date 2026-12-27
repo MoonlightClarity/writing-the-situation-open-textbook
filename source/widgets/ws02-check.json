@@ -1,0 +1,152 @@
+{
+ "slug": "ws02-check",
+ "type": "mc",
+ "title": "Check your understanding: the thesis",
+ "instructions": "Answer each question, then read the explanation — including for the ones you got right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "\"Campuses should require service learning.\" fails the diagnostic because:",
+   "options": [
+    {
+     "id": "a",
+     "text": "It is too short"
+    },
+    {
+     "id": "b",
+     "text": "It has no scope and no reason"
+    },
+    {
+     "id": "c",
+     "text": "It uses the word \"should\""
+    },
+    {
+     "id": "d",
+     "text": "It is about a campus"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The claim is arguable, but nothing narrows it and nothing says why it matters."
+  },
+  {
+   "id": "q2",
+   "prompt": "Which repair gives a claim a scope?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"Students should think more.\""
+    },
+    {
+     "id": "b",
+     "text": "\"Public high school seniors in districts with high rates of subsidized lunch should be required to complete one service-learning course.\""
+    },
+    {
+     "id": "c",
+     "text": "\"Service learning is valuable.\""
+    },
+    {
+     "id": "d",
+     "text": "\"I think service learning matters.\""
+    }
+   ],
+   "answer": "b",
+   "explanation": "It names a population and a requirement that could actually be checked."
+  },
+  {
+   "id": "q3",
+   "prompt": "A thesis of one paragraph is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Complete and finished"
+    },
+    {
+     "id": "b",
+     "text": "An essay topic"
+    },
+    {
+     "id": "c",
+     "text": "A definition"
+    },
+    {
+     "id": "d",
+     "text": "A quotation"
+    }
+   ],
+   "answer": "b",
+   "explanation": "A thesis with subclaims is an essay plan; a thesis with no subclaims is a subject with a predicate attached."
+  },
+  {
+   "id": "q4",
+   "prompt": "The diagnostic's third question asks:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Is the thesis interesting?"
+    },
+    {
+     "id": "b",
+     "text": "Is the scope visible?"
+    },
+    {
+     "id": "c",
+     "text": "Is the thesis short enough?"
+    },
+    {
+     "id": "d",
+     "text": "Is the evidence easy to find?"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Scope is what makes a claim testable rather than sweeping."
+  },
+  {
+   "id": "q5",
+   "prompt": "If one candidate thesis is stronger than the others, you should:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Keep all three in the essay"
+    },
+    {
+     "id": "b",
+     "text": "Choose it and write the rationale explaining the choice"
+    },
+    {
+     "id": "c",
+     "text": "Combine all three into one long sentence"
+    },
+    {
+     "id": "d",
+     "text": "Ask your instructor which to use"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Choosing and explaining is the work. The rationale is where you demonstrate the judgment."
+  },
+  {
+   "id": "q6",
+   "prompt": "A thesis that says \"students should be allowed to use phones in class because phones help them\" fails mainly because:",
+   "options": [
+    {
+     "id": "a",
+     "text": "It is too broad"
+    },
+    {
+     "id": "b",
+     "text": "The reason is asserted rather than shown"
+    },
+    {
+     "id": "c",
+     "text": "It uses first person"
+    },
+    {
+     "id": "d",
+     "text": "It has no conclusion"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The reason exists but is a bare assertion; the essay has not yet earned it."
+  }
+ ]
+}

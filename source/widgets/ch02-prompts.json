@@ -1,0 +1,41 @@
+{
+ "slug": "ch02-prompts",
+ "type": "prompts",
+ "title": "Invention prompt generator",
+ "instructions": "Enter a seed and press Generate. The same seed always produces the same set, so you can return to your work. Answer three of the questions you get.",
+ "count": 6,
+ "pools": {
+  "question": [
+   "What is the reader's problem, stated in the reader's words?",
+   "What does the reader already believe, and how would you know?",
+   "What would change your mind, and have you seen it happen?",
+   "What is the strongest version of the position you disagree with?",
+   "Which specific example in your experience or reading supports this?",
+   "What is at stake if the reader ignores your argument?",
+   "What is the one sentence the reader should repeat after reading?",
+   "What evidence exists, and what is its limit?"
+  ],
+  "lens": [
+   "cause and effect",
+   "comparison",
+   "definition",
+   "example and exception",
+   "cost and benefit",
+   "history",
+   "process",
+   "cause of cause",
+   "consequence",
+   "constraint"
+  ],
+  "source": [
+   "a document I have read",
+   "an interview I conducted",
+   "a data set I collected",
+   "a published study",
+   "an observation I made",
+   "a conversation",
+   "an archived record",
+   "a work of literature"
+  ]
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "slug": "ch07-check",
+ "type": "mc",
+ "title": "Check your understanding: words, tone, and clarity",
+ "instructions": "Choose the best answer. After you answer, the explanation appears — read it even when you were right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "\"The implementation of the schedule change required board approval.\" is best repaired by:",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"The board approved the schedule change.\""
+    },
+    {
+     "id": "b",
+     "text": "\"The implementation... was required by the board.\""
+    },
+    {
+     "id": "c",
+     "text": "\"A board approval was needed.\""
+    },
+    {
+     "id": "d",
+     "text": "\"It was important to note that the board approved it.\""
+    }
+   ],
+   "answer": "a",
+   "explanation": "The revision restores a strong verb and removes the nominalization stack."
+  },
+  {
+   "id": "q2",
+   "prompt": "The passive voice is the better choice when:",
+   "options": [
+    {
+     "id": "a",
+     "text": "The actor is unknown or unimportant, and you want the object to carry focus."
+    },
+    {
+     "id": "b",
+     "text": "You want to sound formal."
+    },
+    {
+     "id": "c",
+     "text": "You are in a hurry."
+    },
+    {
+     "id": "d",
+     "text": "The sentence is too short."
+    }
+   ],
+   "answer": "a",
+   "explanation": "Passive is a tool. It also works well when the actor is the institution and the process is the point."
+  },
+  {
+   "id": "q3",
+   "prompt": "Which sentence best fits a workplace memo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"I am writing to inquire regarding the possibility of adjusting my schedule.\""
+    },
+    {
+     "id": "b",
+     "text": "\"I need approval on Option B by Thursday.\""
+    },
+    {
+     "id": "c",
+     "text": "\"This memo is about scheduling.\""
+    },
+    {
+     "id": "d",
+     "text": "\"Adjustments to my schedule are being considered.\""
+    }
+   ],
+   "answer": "b",
+   "explanation": "A memo leads with the decision required. The other options bury it or dress it up."
+  },
+  {
+   "id": "q4",
+   "prompt": "A paragraph of fifteen identical four-word sentences is primarily a problem of:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Diction"
+    },
+    {
+     "id": "b",
+     "text": "Rhythm"
+    },
+    {
+     "id": "c",
+     "text": "Citation"
+    },
+    {
+     "id": "d",
+     "text": "Scope"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Repetitive rhythm is a structural problem, fixed by varying sentence length deliberately."
+  }
+ ]
+}

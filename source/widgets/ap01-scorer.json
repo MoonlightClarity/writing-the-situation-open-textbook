@@ -1,0 +1,76 @@
+{
+ "slug": "ap01-scorer",
+ "type": "scorer",
+ "title": "Rubric self-scorer: R10 research-based argument",
+ "instructions": "Score each criterion from 1 to 4 using the descriptors in Appendix A. The tool computes your percentage with the published formula and names the criterion where one level of improvement would add the most points.",
+ "formula": "score = (sum of level x weight) / (sum of weight x max level) x 100",
+ "maxLevel": 4,
+ "criteria": [
+  {
+   "id": "claim",
+   "name": "Claim and scope",
+   "weight": 20,
+   "levels": {
+    "1": "No thesis, or a topic.",
+    "2": "A position that is broad or unsupported by a reason.",
+    "3": "An arguable, scoped thesis with a reason.",
+    "4": "An arguable, scoped thesis whose reason shows why the scope matters."
+   }
+  },
+  {
+   "id": "evidence",
+   "name": "Evidence and warrant",
+   "weight": 20,
+   "levels": {
+    "1": "Little or no evidence.",
+    "2": "Evidence present but adjacent to claims without reasoning.",
+    "3": "Relevant evidence with reasoning that links it to the claim.",
+    "4": "Evidence of several kinds, each linked by a stated warrant, with limits named."
+   }
+  },
+  {
+   "id": "validity",
+   "name": "Validity of the inference",
+   "weight": 20,
+   "levels": {
+    "1": "The conclusion does not follow from the premises.",
+    "2": "The conclusion mostly follows, but a hidden warrant is smuggled in or the conclusion outruns the evidence.",
+    "3": "The conclusion follows, and the one warrant that carries the argument is stated and defensible.",
+    "4": "The conclusion follows, every warrant is stated, and the conclusion is no stronger than the evidence supports."
+   }
+  },
+  {
+   "id": "counter",
+   "name": "Counterargument and rebuttal",
+   "weight": 15,
+   "levels": {
+    "1": "No objection raised.",
+    "2": "A weak objection, or a rebuttal that restates the claim.",
+    "3": "A fair objection with a response.",
+    "4": "The strongest objection, partly conceded, then answered on new ground."
+   }
+  },
+  {
+   "id": "org",
+   "name": "Organization and transitions",
+   "weight": 10,
+   "levels": {
+    "1": "Order appears arbitrary.",
+    "2": "Order follows a template.",
+    "3": "Order is justified and transitions name relationships.",
+    "4": "Order is justified, seams are named, and the essay ends with a result or an action."
+   }
+  },
+  {
+   "id": "style",
+   "name": "Style and documentation",
+   "weight": 15,
+   "levels": {
+    "1": "Boundary errors, or citations that are unverified or missing.",
+    "2": "Frequent sentence errors, or documentation problems.",
+    "3": "Sentences are controlled and citations are correct and verified.",
+    "4": "Sentences are controlled and varied, and every citation is verified, credited, and integrated."
+   }
+  }
+ ]
+}

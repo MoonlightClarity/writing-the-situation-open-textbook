@@ -1,0 +1,104 @@
+{
+ "slug": "ch14-check",
+ "type": "mc",
+ "title": "Check your understanding: public, workplace, and digital genres",
+ "instructions": "Choose the best answer. After you answer, the explanation appears — read it even when you were right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "A professional email's first line should:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Give background story"
+    },
+    {
+     "id": "b",
+     "text": "State who you are if needed and what you want"
+    },
+    {
+     "id": "c",
+     "text": "Apologize for writing"
+    },
+    {
+     "id": "d",
+     "text": "Restate the previous message"
+    }
+   ],
+   "answer": "b",
+   "explanation": "One request, up front, makes the reply easy."
+  },
+  {
+   "id": "q2",
+   "prompt": "A memo's request belongs:",
+   "options": [
+    {
+     "id": "a",
+     "text": "In the final paragraph"
+    },
+    {
+     "id": "b",
+     "text": "In the subject line and first sentence"
+    },
+    {
+     "id": "c",
+     "text": "In a footnote"
+    },
+    {
+     "id": "d",
+     "text": "In the closing"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The subject line names the topic and action; the first sentence states the request."
+  },
+  {
+   "id": "q3",
+   "prompt": "Which sentence is written for a campus newsletter op-ed rather than a formal research essay?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"This essay will discuss the Route 14 cuts in detail.\""
+    },
+    {
+     "id": "b",
+     "text": "\"But the agency's own numbers tell a different story.\""
+    },
+    {
+     "id": "c",
+     "text": "\"The aforementioned agency has published a report.\""
+    },
+    {
+     "id": "d",
+     "text": "\"According to the aforementioned agency, a report was published.\""
+    }
+   ],
+   "answer": "b",
+   "explanation": "It is direct, first-person-friendly, and built to keep a public reader moving."
+  },
+  {
+   "id": "q4",
+   "prompt": "A post on social media should:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Set out the full argument"
+    },
+    {
+     "id": "b",
+     "text": "Carry one idea with its immediate context and no preamble"
+    },
+    {
+     "id": "c",
+     "text": "Include a full works-cited list"
+    },
+    {
+     "id": "d",
+     "text": "Avoid the reader's likely objection"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The genre's promise is one idea, immediately. Preambles are the fastest way to lose a reader."
+  }
+ ]
+}

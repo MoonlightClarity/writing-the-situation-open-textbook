@@ -1,0 +1,200 @@
+{
+ "slug": "ws05",
+ "type": "mc",
+ "title": "Sentence workshop: find and repair the error",
+ "instructions": "Answer each question, then read the explanation — including for the ones you got right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "Name the error: \"Which the students will resist.\"",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fragment"
+    },
+    {
+     "id": "b",
+     "text": "Run-on"
+    },
+    {
+     "id": "c",
+     "text": "Comma splice"
+    },
+    {
+     "id": "d",
+     "text": "No error"
+    }
+   ],
+   "answer": "a",
+   "explanation": "No subject and no independent clause. Repair: \"The proposal is one that students will resist.\""
+  },
+  {
+   "id": "q2",
+   "prompt": "Name the error: \"The survey was in March the vote is in April.\"",
+   "options": [
+    {
+     "id": "a",
+     "text": "Comma splice"
+    },
+    {
+     "id": "b",
+     "text": "Fragment"
+    },
+    {
+     "id": "c",
+     "text": "Run-on"
+    },
+    {
+     "id": "d",
+     "text": "Faulty parallelism"
+    }
+   ],
+   "answer": "c",
+   "explanation": "Two complete sentences with no punctuation between them. Repair with a period or a semicolon."
+  },
+  {
+   "id": "q3",
+   "prompt": "Name the error: \"The vote is in April, the survey was in March.\"",
+   "options": [
+    {
+     "id": "a",
+     "text": "Run-on"
+    },
+    {
+     "id": "b",
+     "text": "Comma splice"
+    },
+    {
+     "id": "c",
+     "text": "Fragment"
+    },
+    {
+     "id": "d",
+     "text": "Parallelism"
+    }
+   ],
+   "answer": "b",
+   "explanation": "A comma alone joins two independent clauses. Repair with a semicolon, a coordinator, or a subordinator."
+  },
+  {
+   "id": "q4",
+   "prompt": "Repair: \"The committee reviewed the budget, discussed the fare change, and the delay.\"",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"The committee reviewed the budget, discussed the fare change, and delayed the vote.\""
+    },
+    {
+     "id": "b",
+     "text": "\"The committee reviewed the budget and discussed the fare change and the delay.\""
+    },
+    {
+     "id": "c",
+     "text": "\"The committee reviewed the budget, discussed the fare change, and then the delay was considered.\""
+    },
+    {
+     "id": "d",
+     "text": "No repair is needed."
+    }
+   ],
+   "answer": "a",
+   "explanation": "Restoring the verb pattern makes the series parallel."
+  },
+  {
+   "id": "q5",
+   "prompt": "Which sentence has a dangling modifier?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"Running for the bus, the door closed.\""
+    },
+    {
+     "id": "b",
+     "text": "\"Running for the bus, she caught the door.\""
+    },
+    {
+     "id": "c",
+     "text": "\"The door closed while she ran for the bus.\""
+    },
+    {
+     "id": "d",
+     "text": "\"After running for the bus, she reached the stop.\""
+    }
+   ],
+   "answer": "a",
+   "explanation": "The implied subject of \"Running\" is not the subject of the main clause."
+  },
+  {
+   "id": "q6",
+   "prompt": "Which combination best fixes the fused sentence \"The stops carry evening riders the agency counts only midday trips.\"?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"The stops carry evening riders, the agency counts only midday trips.\""
+    },
+    {
+     "id": "b",
+     "text": "\"The stops carry evening riders; the agency counts only midday trips.\""
+    },
+    {
+     "id": "c",
+     "text": "\"The stops carry evening riders because the agency counts only midday trips.\""
+    },
+    {
+     "id": "d",
+     "text": "\"The stops that carry evening riders are ones the agency counts only midday trips.\""
+    }
+   ],
+   "answer": "c",
+   "explanation": "Subordination states the cause relationship and makes the second clause dependent, which the fused sentence failed to do."
+  },
+  {
+   "id": "q7",
+   "prompt": "Which version puts the intended emphasis on the survey?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"The council did not count the riders Marcus surveyed.\""
+    },
+    {
+     "id": "b",
+     "text": "\"The riders Marcus surveyed were not counted by the council.\""
+    },
+    {
+     "id": "c",
+     "text": "\"Not counted by the council were the riders Marcus surveyed.\""
+    },
+    {
+     "id": "d",
+     "text": "\"Marcus surveyed riders whom the council did not count.\""
+    }
+   ],
+   "answer": "b",
+   "explanation": "The surveyed riders are the subject, so they carry the emphasis."
+  },
+  {
+   "id": "q8",
+   "prompt": "A paragraph of fifteen four-word sentences is best repaired by:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Adding transitions"
+    },
+    {
+     "id": "b",
+     "text": "Varying sentence lengths deliberately"
+    },
+    {
+     "id": "c",
+     "text": "Adding examples"
+    },
+    {
+     "id": "d",
+     "text": "Replacing passive verbs"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Uniform length produces a metronome rhythm. Vary length to control emphasis."
+  }
+ ]
+}

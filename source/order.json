@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "book": {
+    "title": "Writing the Situation",
+    "subtitle": "An Interactive English Composition I Textbook",
+    "file": "Writing the Situation.html"
+  },
+  "sections": [
+    {
+      "id": "fm",
+      "file": "00-front-matter.md",
+      "title": "How to Use This Book",
+      "kind": "front"
+    },
+    {
+      "id": "ch01",
+      "file": "ch01-writing-situation.md",
+      "title": "The Writing Situation",
+      "unit": 1
+    },
+    {
+      "id": "ch02",
+      "file": "ch02-discovery.md",
+      "title": "Discovery: Invention and Prewriting",
+      "unit": 1
+    },
+    {
+      "id": "ch03",
+      "file": "ch03-planning.md",
+      "title": "Planning: Thesis, Outline, Organization",
+      "unit": 1
+    },
+    {
+      "id": "ch04",
+      "file": "ch04-drafting.md",
+      "title": "Drafting: Paragraphs, Focus, Development",
+      "unit": 1
+    },
+    {
+      "id": "ch05",
+      "file": "ch05-revision.md",
+      "title": "Revision and Editing: The Recursive Loop",
+      "unit": 1
+    },
+    {
+      "id": "ch06",
+      "file": "ch06-sentence-boundaries.md",
+      "title": "Sentence Boundaries and Structure",
+      "unit": 1
+    },
+    {
+      "id": "ch07",
+      "file": "ch07-words-tone-clarity.md",
+      "title": "Words, Tone, and Clarity",
+      "unit": 1
+    },
+    {
+      "id": "ch08",
+      "file": "ch08-grammar-in-context.md",
+      "title": "Grammar That Travels",
+      "unit": 2
+    },
+    {
+      "id": "ch09",
+      "file": "ch09-exposition-analysis.md",
+      "title": "Exposition and Analysis",
+      "unit": 3
+    },
+    {
+      "id": "ch10",
+      "file": "ch10-argument-persuasion.md",
+      "title": "Argument and Persuasion",
+      "unit": 3
+    },
+    {
+      "id": "ch11",
+      "file": "ch11-research-sources.md",
+      "title": "Research and Source Evaluation",
+      "unit": 3
+    },
+    {
+      "id": "ch12",
+      "file": "ch12-documentation-integrity.md",
+      "title": "Documentation and Integrity",
+      "unit": 3
+    },
+    {
+      "id": "ch13",
+      "file": "ch13-narrative-reflection.md",
+      "title": "Narrative and Reflection",
+      "unit": 4
+    },
+    {
+      "id": "ch14",
+      "file": "ch14-public-workplace-genres.md",
+      "title": "Public, Workplace, and Digital Genres",
+      "unit": 4
+    },
+    {
+      "id": "ws01",
+      "file": "ws01-rhetorical-situation.md",
+      "title": "Workshop 1: Rhetorical Situation",
+      "kind": "workshop"
+    },
+    {
+      "id": "ws02",
+      "file": "ws02-thesis.md",
+      "title": "Workshop 2: The Thesis",
+      "kind": "workshop"
+    },
+    {
+      "id": "ws03",
+      "file": "ws03-argument-map.md",
+      "title": "Workshop 3: Argument Map and Outline",
+      "kind": "workshop"
+    },
+    {
+      "id": "ws04",
+      "file": "ws04-paragraph.md",
+      "title": "Workshop 4: The Paragraph",
+      "kind": "workshop"
+    },
+    {
+      "id": "ws05",
+      "file": "ws05-sentences.md",
+      "title": "Workshop 5: Sentences",
+      "kind": "workshop"
+    },
+    {
+      "id": "ws06",
+      "file": "ws06-style.md",
+      "title": "Workshop 6: Style",
+      "kind": "workshop"
+    },
+    {
+      "id": "ws07",
+      "file": "ws07-peer-review.md",
+      "title": "Workshop 7: Peer Review",
+      "kind": "workshop"
+    },
+    {
+      "id": "ws08",
+      "file": "ws08-research-bibliography.md",
+      "title": "Workshop 8: Research and Annotated Bibliography",
+      "kind": "workshop"
+    },
+    {
+      "id": "ws09",
+      "file": "ws09-citation-clinic.md",
+      "title": "Workshop 9: Citation Clinic",
+      "kind": "workshop"
+    },
+    {
+      "id": "ws10",
+      "file": "ws10-portfolio.md",
+      "title": "Workshop 10: Portfolio and Revision Plan",
+      "kind": "workshop"
+    },
+    {
+      "id": "ap01",
+      "file": "ap01-rubrics.md",
+      "title": "Appendix A: Rubrics",
+      "kind": "appendix"
+    },
+    {
+      "id": "ap02",
+      "file": "ap02-grammar-reference.md",
+      "title": "Appendix B: Grammar and Punctuation Reference",
+      "kind": "appendix"
+    },
+    {
+      "id": "ap03",
+      "file": "ap03-revision-checklists.md",
+      "title": "Appendix C: Revision Checklists and Editing Passes",
+      "kind": "appendix"
+    },
+    {
+      "id": "ap04",
+      "file": "ap04-model-passages.md",
+      "title": "Appendix D: Annotated Model Passages",
+      "kind": "appendix"
+    },
+    {
+      "id": "ap05",
+      "file": "ap05-instructor-resources.md",
+      "title": "Appendix E: Instructor Resources and Course Mapping",
+      "kind": "appendix"
+    },
+    {
+      "id": "res",
+      "file": "open-access-resources.md",
+      "title": "Open-Access Web Resources",
+      "kind": "resources"
+    },
+    {
+      "id": "gl",
+      "file": "glossary-index.md",
+      "title": "Glossary and Index",
+      "kind": "glossary"
+    }
+  ],
+  "units": [
+    {
+      "n": 1,
+      "title": "Writing as a Process",
+      "chapters": [
+        "ch01",
+        "ch02",
+        "ch03",
+        "ch04",
+        "ch05"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Language and Style",
+      "chapters": [
+        "ch06",
+        "ch07",
+        "ch08"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Ideas, Evidence, and Responsibility",
+      "chapters": [
+        "ch09",
+        "ch10",
+        "ch11",
+        "ch12"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Genres and Public Situations",
+      "chapters": [
+        "ch13",
+        "ch14"
+      ]
+    }
+  ]
+}

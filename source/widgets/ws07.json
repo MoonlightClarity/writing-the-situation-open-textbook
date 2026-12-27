@@ -1,0 +1,38 @@
+{
+ "slug": "ws07",
+ "type": "checklist",
+ "title": "Peer-review checklist",
+ "instructions": "For each comment you plan to write, record what you noticed and how often it happens. The tool computes priority = severity x frequency and orders your comments so you lead with the ones that matter most.",
+ "items": [
+  {
+   "id": "c1",
+   "label": "A paragraph states a fact but never says why it matters to the claim",
+   "detail": "Severity: does this break the argument for the reader? Frequency: how many places in the draft?"
+  },
+  {
+   "id": "c2",
+   "label": "The topic sentence reports instead of asserting",
+   "detail": "Severity: does this leave the reader without a point to follow? Frequency: how many paragraphs?"
+  },
+  {
+   "id": "c3",
+   "label": "A quotation runs long and could be paraphrased",
+   "detail": "Severity: does this cost clarity or space? Frequency: how many quotations?"
+  },
+  {
+   "id": "c4",
+   "label": "The introduction promises something the essay does not deliver",
+   "detail": "Severity: does this mislead the reader about the whole essay? Frequency: once or throughout?"
+  },
+  {
+   "id": "c5",
+   "label": "Transitions announce rather than relate",
+   "detail": "Severity: does this break the logic or only sound awkward? Frequency: how many seams?"
+  },
+  {
+   "id": "c6",
+   "label": "The conclusion summarizes what the essay already said",
+   "detail": "Severity: does this waste the reader's final impression? Frequency: once or throughout?"
+  }
+ ]
+}

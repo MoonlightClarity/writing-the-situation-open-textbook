@@ -1,0 +1,152 @@
+{
+ "slug": "ws07-check",
+ "type": "mc",
+ "title": "Check your understanding: peer review",
+ "instructions": "Answer each question, then read the explanation — including for the ones you got right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "The purpose of a peer-review memo is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "To show that you read the essay"
+    },
+    {
+     "id": "b",
+     "text": "To give the writer operations they can act on"
+    },
+    {
+     "id": "c",
+     "text": "To grade the essay"
+    },
+    {
+     "id": "d",
+     "text": "To summarize the essay"
+    }
+   ],
+   "answer": "b",
+   "explanation": "A review is measured by usefulness. Summaries of the essay show reading, not usefulness."
+  },
+  {
+   "id": "q2",
+   "prompt": "Which comment includes all four parts of a usable review?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"Paragraph 3 is confusing.\""
+    },
+    {
+     "id": "b",
+     "text": "\"I did not understand the second half of paragraph 3.\""
+    },
+    {
+     "id": "c",
+     "text": "\"Paragraph 3, second sentence: it states the survey result but does not say why it matters to the council's count, so I could not follow how it supports your claim — consider naming the source in that sentence.\""
+    },
+    {
+     "id": "d",
+     "text": "\"Paragraph 3 needs work.\""
+    }
+   ],
+   "answer": "c",
+   "explanation": "Location, observation, effect, and option — all four are present."
+  },
+  {
+   "id": "q3",
+   "prompt": "The priority formula severity x frequency exists to:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rank comments so the most damaging and most repeated problems come first"
+    },
+    {
+     "id": "b",
+     "text": "Decide how long the review should be"
+    },
+    {
+     "id": "c",
+     "text": "Calculate a grade"
+    },
+    {
+     "id": "d",
+     "text": "Choose the writer's topic"
+    }
+   ],
+   "answer": "a",
+   "explanation": "A review that leads with a minor issue buries the issue that would change the essay."
+  },
+  {
+   "id": "q4",
+   "prompt": "When receiving a review, the most useful first move is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Implement every suggestion"
+    },
+    {
+     "id": "b",
+     "text": "Sort the comments into change, decline with reason, and question"
+    },
+    {
+     "id": "c",
+     "text": "Reply to every comment at length"
+    },
+    {
+     "id": "d",
+     "text": "Ignore the comments you dislike"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Sorting shows which suggestions serve the argument and which serve the reviewer's taste."
+  },
+  {
+   "id": "q5",
+   "prompt": "Declining a reviewer's suggestion is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rude and should be avoided"
+    },
+    {
+     "id": "b",
+     "text": "Legitimate when you state a reason"
+    },
+    {
+     "id": "c",
+     "text": "Only allowed for your instructor"
+    },
+    {
+     "id": "d",
+     "text": "A sign that you did not revise"
+    }
+   ],
+   "answer": "b",
+   "explanation": "A writer who accepts every suggestion produces a document with no author. The middle pile is healthy."
+  },
+  {
+   "id": "q6",
+   "prompt": "Specific praise in a review is valuable because:",
+   "options": [
+    {
+     "id": "a",
+     "text": "It makes the writer feel good"
+    },
+    {
+     "id": "b",
+     "text": "It tells the writer what to keep when revising"
+    },
+    {
+     "id": "c",
+     "text": "It is required by the rubric"
+    },
+    {
+     "id": "d",
+     "text": "It shortens the review"
+    }
+   ],
+   "answer": "b",
+   "explanation": "\"The move from the survey to the council minutes in paragraph 2 does real work\" identifies a technique worth preserving."
+  }
+ ]
+}

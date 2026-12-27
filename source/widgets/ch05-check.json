@@ -1,0 +1,104 @@
+{
+ "slug": "ch05-check",
+ "type": "mc",
+ "title": "Check your understanding: revision and editing",
+ "instructions": "Choose the best answer. After you answer, the explanation appears — read it even when you were right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "Revision differs from editing in that revision:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fixes commas"
+    },
+    {
+     "id": "b",
+     "text": "Changes what the text means"
+    },
+    {
+     "id": "c",
+     "text": "Runs last"
+    },
+    {
+     "id": "d",
+     "text": "Is done alone"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Revision alters the claim, evidence, order, or scope. Editing alters expression."
+  },
+  {
+   "id": "q2",
+   "prompt": "Why run the editing passes in a fixed order?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Because it is faster."
+    },
+    {
+     "id": "b",
+     "text": "Because editing paragraphs you will delete wastes effort."
+    },
+    {
+     "id": "c",
+     "text": "Because instructors require it."
+    },
+    {
+     "id": "d",
+     "text": "Because proofreading comes first."
+    }
+   ],
+   "answer": "b",
+   "explanation": "Revision moves paragraphs, which invalidates sentence-level edits. Order protects your time."
+  },
+  {
+   "id": "q3",
+   "prompt": "Which peer-review comment is usable?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"This paragraph is confusing.\""
+    },
+    {
+     "id": "b",
+     "text": "\"Your thesis is bad.\""
+    },
+    {
+     "id": "c",
+     "text": "\"Paragraph 2 states a fact but never says why it matters to your claim.\""
+    },
+    {
+     "id": "d",
+     "text": "\"Try harder.\""
+    }
+   ],
+   "answer": "c",
+   "explanation": "It gives a location, an observation, and an implied operation the writer can act on."
+  },
+  {
+   "id": "q4",
+   "prompt": "A revision memo should include:",
+   "options": [
+    {
+     "id": "a",
+     "text": "A list of every change you made"
+    },
+    {
+     "id": "b",
+     "text": "The main revision and why, plus what you declined and why"
+    },
+    {
+     "id": "c",
+     "text": "A summary of the essay"
+    },
+    {
+     "id": "d",
+     "text": "A plagiarism statement"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The memo demonstrates decisions. A list of every change does not tell the reader what you judged."
+  }
+ ]
+}

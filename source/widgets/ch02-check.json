@@ -1,0 +1,104 @@
+{
+ "slug": "ch02-check",
+ "type": "mc",
+ "title": "Check your understanding: discovery",
+ "instructions": "Choose the best answer. After you answer, the explanation appears — read it even when you were right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "Which prewriting method best generates the questions your essay will have to answer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Freewriting"
+    },
+    {
+     "id": "b",
+     "text": "Questioning"
+    },
+    {
+     "id": "c",
+     "text": "Clustering"
+    },
+    {
+     "id": "d",
+     "text": "Proofreading"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Questioning produces the reader's questions, which become the essay's subclaims."
+  },
+  {
+   "id": "q2",
+   "prompt": "What is the main output of invention?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A finished draft"
+    },
+    {
+     "id": "b",
+     "text": "Material: questions, examples, claims, exceptions"
+    },
+    {
+     "id": "c",
+     "text": "A corrected paragraph"
+    },
+    {
+     "id": "d",
+     "text": "A title"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Invention produces raw material. Arrangement and drafting come later."
+  },
+  {
+   "id": "q3",
+   "prompt": "You know what you think but not why. Which method fits best?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Freewriting for ten minutes"
+    },
+    {
+     "id": "b",
+     "text": "Listing what you know"
+    },
+    {
+     "id": "c",
+     "text": "Questioning, then listing reasons"
+    },
+    {
+     "id": "d",
+     "text": "Editing for concision"
+    }
+   ],
+   "answer": "c",
+   "explanation": "Questioning exposes the reasons you have not yet articulated, and listing makes them countable."
+  },
+  {
+   "id": "q4",
+   "prompt": "Reading without a question most often produces what result?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Strong notes"
+    },
+    {
+     "id": "b",
+     "text": "A full outline"
+    },
+    {
+     "id": "c",
+     "text": "The feeling of understanding with little recall"
+    },
+    {
+     "id": "d",
+     "text": "A thesis"
+    }
+   ],
+   "answer": "c",
+   "explanation": "Storage is not reading. A question gives the reading a stopping point and a purpose."
+  }
+ ]
+}

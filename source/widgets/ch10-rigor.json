@@ -1,0 +1,152 @@
+{
+ "slug": "ch10-rigor",
+ "type": "mc",
+ "title": "Diagnose the argument",
+ "instructions": "Name the failure precisely. Consistency is not validity, and an argument can be true and still invalid.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "\"All Route 14 riders use the clinic stop. Nadia uses Route 14. Therefore Nadia uses the clinic stop.\" The argument is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Valid"
+    },
+    {
+     "id": "b",
+     "text": "Invalid (converse error)"
+    },
+    {
+     "id": "c",
+     "text": "Unsound"
+    },
+    {
+     "id": "d",
+     "text": "Question-begging"
+    }
+   ],
+   "answer": "a",
+   "explanation": "The conclusion follows necessarily from the premises. Whether the premises are true is a separate question, settled by evidence rather than by the form of the argument."
+  },
+  {
+   "id": "q2",
+   "prompt": "\"Nadia uses the clinic stop. Therefore Nadia uses Route 14.\" The argument is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Valid"
+    },
+    {
+     "id": "b",
+     "text": "Consistent but invalid"
+    },
+    {
+     "id": "c",
+     "text": "Sound"
+    },
+    {
+     "id": "d",
+     "text": "Overgeneralized"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The inference runs backwards: Nadia could use the clinic stop by bus and a different route home. Nothing in the writing contradicts itself, and the conclusion could still be false."
+  },
+  {
+   "id": "q3",
+   "prompt": "\"The council's ridership summary shows evening use is low, so the evening stops should be closed.\" The agency's summary actually counts mainly midday trips. The argument is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Invalid"
+    },
+    {
+     "id": "b",
+     "text": "Valid but unsound"
+    },
+    {
+     "id": "c",
+     "text": "Question-begging"
+    },
+    {
+     "id": "d",
+     "text": "Overgeneralized"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The inference is fine; the premise is false. Validity plus a false premise is unsound, and the repair is to verify the premise or weaken the conclusion."
+  },
+  {
+   "id": "q4",
+   "prompt": "\"Should Route 14 be kept? Yes, because Route 14 should be kept.\" The argument is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Valid"
+    },
+    {
+     "id": "b",
+     "text": "Unsound"
+    },
+    {
+     "id": "c",
+     "text": "Question-begging"
+    },
+    {
+     "id": "d",
+     "text": "Overgeneralized"
+    }
+   ],
+   "answer": "c",
+   "explanation": "The conclusion is assumed in a premise, so the argument proves nothing. The repair is independent evidence, not a restatement."
+  },
+  {
+   "id": "q5",
+   "prompt": "\"Every published study of night-shift childcare found lower turnover. Our county program will reduce turnover.\" The precise diagnosis is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Invalid"
+    },
+    {
+     "id": "b",
+     "text": "Question-begging"
+    },
+    {
+     "id": "c",
+     "text": "Overgeneralization, unless the studies include county night workers"
+    },
+    {
+     "id": "d",
+     "text": "Equivocation"
+    }
+   ],
+   "answer": "c",
+   "explanation": "The inference may be perfectly valid; the risk is that the conclusion reaches further than the evidence supports. Naming it precisely tells you whether to narrow the claim or to gather better evidence."
+  },
+  {
+   "id": "q6",
+   "prompt": "\"The council's policy was adopted by a committee, and the committee decided the policy was fair, so the policy is fair.\" The failure is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Equivocation"
+    },
+    {
+     "id": "b",
+     "text": "Invalid inference"
+    },
+    {
+     "id": "c",
+     "text": "Unsound premises"
+    },
+    {
+     "id": "d",
+     "text": "Valid but uninteresting"
+    }
+   ],
+   "answer": "b",
+   "explanation": "A committee deciding that a policy is fair does not make it fair; the conclusion does not follow from who decided it. The committee's judgment is treated as if it were the fact itself."
+  }
+ ]
+}

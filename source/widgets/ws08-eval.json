@@ -1,0 +1,152 @@
+{
+ "slug": "ws08-eval",
+ "type": "mc",
+ "title": "Check your understanding: source evaluation",
+ "instructions": "Answer each question, then read the explanation — including for the ones you got right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "A transcript of a council meeting where a witness testified is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "A tertiary source"
+    },
+    {
+     "id": "b",
+     "text": "A secondary source"
+    },
+    {
+     "id": "c",
+     "text": "A primary source"
+    },
+    {
+     "id": "d",
+     "text": "Common knowledge"
+    }
+   ],
+   "answer": "c",
+   "explanation": "The testimony is original evidence of what was said."
+  },
+  {
+   "id": "q2",
+   "prompt": "A textbook chapter summarizing twenty studies is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Primary"
+    },
+    {
+     "id": "b",
+     "text": "Secondary"
+    },
+    {
+     "id": "c",
+     "text": "Tertiary"
+    },
+    {
+     "id": "d",
+     "text": "A citation"
+    }
+   ],
+   "answer": "b",
+   "explanation": "It interprets primary sources. Encyclopedias and bibliographies would be tertiary."
+  },
+  {
+   "id": "q3",
+   "prompt": "A survey of 62 riders, recruited at two bus stops, most reliably supports:",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"All city riders depend on Route 14.\""
+    },
+    {
+     "id": "b",
+     "text": "\"Evening use is high among riders we surveyed at those stops.\""
+    },
+    {
+     "id": "c",
+     "text": "\"The agency counts trips incorrectly.\""
+    },
+    {
+     "id": "d",
+     "text": "\"The council will vote against the route.\""
+    }
+   ],
+   "answer": "b",
+   "explanation": "The claim must stay inside what the method supports: the sample and the recruitment."
+  },
+  {
+   "id": "q4",
+   "prompt": "Lateral reading is most useful when:",
+   "options": [
+    {
+     "id": "a",
+     "text": "The source looks professional but its origin is unclear"
+    },
+    {
+     "id": "b",
+     "text": "You need a shorter summary"
+    },
+    {
+     "id": "c",
+     "text": "Your draft is too long"
+    },
+    {
+     "id": "d",
+     "text": "You are formatting citations"
+    }
+   ],
+   "answer": "a",
+   "explanation": "Design and polish are cheap; provenance is what needs checking."
+  },
+  {
+   "id": "q5",
+   "prompt": "A source's limitation is best written as:",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"This source is bad.\""
+    },
+    {
+     "id": "b",
+     "text": "\"It does not show how the cost affects nurses who drive, because it surveyed only bus riders.\""
+    },
+    {
+     "id": "c",
+     "text": "\"It is old.\""
+    },
+    {
+     "id": "d",
+     "text": "\"It is long.\""
+    }
+   ],
+   "answer": "b",
+   "explanation": "A limitation names what the evidence cannot show, which is what an argument can then address."
+  },
+  {
+   "id": "q6",
+   "prompt": "The synthesis matrix is most useful for finding:",
+   "options": [
+    {
+     "id": "a",
+     "text": "More sources"
+    },
+    {
+     "id": "b",
+     "text": "The relationships among sources, including the gap your essay can name"
+    },
+    {
+     "id": "c",
+     "text": "Better quotations"
+    },
+    {
+     "id": "d",
+     "text": "A shorter bibliography"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Reading across a row produces the sentence that no single source states."
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "slug": "ch12-check",
+ "type": "mc",
+ "title": "Check your understanding: documentation and integrity",
+ "instructions": "Choose the best answer. After you answer, the explanation appears — read it even when you were right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "In MLA style, the journal article by Kowalski is found in:",
+   "options": [
+    {
+     "id": "a",
+     "text": "The journal Journal of Urban Transit Studies"
+    },
+    {
+     "id": "b",
+     "text": "The database you used"
+    },
+    {
+     "id": "c",
+     "text": "The city of Rookery"
+    },
+    {
+     "id": "d",
+     "text": "Your own notes"
+    }
+   ],
+   "answer": "a",
+   "explanation": "The container is the larger work in which the source appears: the journal issue."
+  },
+  {
+   "id": "q2",
+   "prompt": "Which sentence is a legitimate paraphrase?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"The agency's summary counts mainly midday trips (Ward 41).\""
+    },
+    {
+     "id": "b",
+     "text": "\"Midday trips are the main trips the agency's summary counts (Ward 41).\""
+    },
+    {
+     "id": "c",
+     "text": "\"Because the agency's summary counts mainly midday trips, the stops serving evening riders look underused (Ward 41).\""
+    },
+    {
+     "id": "d",
+     "text": "\"The summary counts mainly midday trips, which means the stops look underused.\""
+    }
+   ],
+   "answer": "c",
+   "explanation": "It restates the passage in your own structure and then interprets it, which is the move an academic essay needs."
+  },
+  {
+   "id": "q3",
+   "prompt": "Patchwriting is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quoting accurately and removing the quotation marks without rebuilding the passage"
+    },
+    {
+     "id": "b",
+     "text": "Copying an essay"
+    },
+    {
+     "id": "c",
+     "text": "Citing a source you did not read"
+    },
+    {
+     "id": "d",
+     "text": "Paraphrasing with a synonym"
+    }
+   ],
+   "answer": "a",
+   "explanation": "It looks like your prose but still follows the source's structure and wording."
+  },
+  {
+   "id": "q4",
+   "prompt": "A language model invents a citation for you. The correct response is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Use it if it looks plausible"
+    },
+    {
+     "id": "b",
+     "text": "Use it with a qualifier"
+    },
+    {
+     "id": "c",
+     "text": "Verify every citation against the source and remove anything you cannot confirm"
+    },
+    {
+     "id": "d",
+     "text": "Cite the model as the source"
+    }
+   ],
+   "answer": "c",
+   "explanation": "Verification is part of the intellectual work. Unverifiable citations are liabilities."
+  },
+  {
+   "id": "q5",
+   "prompt": "A model disclosure should name:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Only the tool"
+    },
+    {
+     "id": "b",
+     "text": "The tool, what you used it for, and what you did with the output"
+    },
+    {
+     "id": "c",
+     "text": "Only the paragraphs it touched"
+    },
+    {
+     "id": "d",
+     "text": "Nothing, if the result was good"
+    }
+   ],
+   "answer": "b",
+   "explanation": "A disclosure that names the use and the verification is honest and checkable."
+  }
+ ]
+}

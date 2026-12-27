@@ -1,0 +1,91 @@
+{
+ "slug": "ws09",
+ "type": "form",
+ "title": "Citation clinic",
+ "instructions": "Build three works-cited entries and three in-text citations, then run the verification and paraphrase checks. Nothing here reaches the network; the sources are the ones you opened and read.",
+ "fields": [
+  {
+   "id": "verify",
+   "label": "Verification log - for each source: author, title, container, date, location, and the page or paragraph you will cite",
+   "kind": "textarea",
+   "rows": 6,
+   "check": {
+    "minWords": 25,
+    "requiresYear": true
+   }
+  },
+  {
+   "id": "entry1",
+   "label": "Works-cited entry 1",
+   "kind": "textarea",
+   "rows": 3,
+   "check": {
+    "minWords": 20,
+    "requiresYear": true
+   }
+  },
+  {
+   "id": "entry2",
+   "label": "Works-cited entry 2",
+   "kind": "textarea",
+   "rows": 3,
+   "check": {
+    "minWords": 20,
+    "requiresYear": true
+   }
+  },
+  {
+   "id": "entry3",
+   "label": "Works-cited entry 3",
+   "kind": "textarea",
+   "rows": 3,
+   "check": {
+    "minWords": 20,
+    "requiresYear": true
+   }
+  },
+  {
+   "id": "intext",
+   "label": "Your in-text citations, with the sentence each one supports",
+   "kind": "textarea",
+   "rows": 5,
+   "check": {
+    "minWords": 15
+   }
+  },
+  {
+   "id": "move",
+   "label": "For each source-based sentence: summary, paraphrase, quotation, or analysis?",
+   "kind": "textarea",
+   "rows": 4,
+   "check": {
+    "minWords": 10
+   }
+  },
+  {
+   "id": "paraphrase",
+   "label": "Paraphrase test - write a source-based sentence, then show what you changed so a reader could not trace it to the source",
+   "kind": "textarea",
+   "rows": 4,
+   "check": {
+    "minWords": 15
+   }
+  },
+  {
+   "id": "integrity",
+   "label": "Integrity statement",
+   "kind": "textarea",
+   "rows": 5,
+   "check": {
+    "minWords": 25,
+    "anyOfWords": [
+     "verified",
+     "read",
+     "checked",
+     "confirm",
+     "opened"
+    ]
+   }
+  }
+ ]
+}

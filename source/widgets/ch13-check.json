@@ -1,0 +1,104 @@
+{
+ "slug": "ch13-check",
+ "type": "mc",
+ "title": "Check your understanding: narrative and reflection",
+ "instructions": "Choose the best answer. After you answer, the explanation appears — read it even when you were right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "The difference between a sequence of events and a narrative is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Length"
+    },
+    {
+     "id": "b",
+     "text": "A controlling idea that shapes which events are highlighted"
+    },
+    {
+     "id": "c",
+     "text": "First person"
+    },
+    {
+     "id": "d",
+     "text": "A happy ending"
+    }
+   ],
+   "answer": "b",
+   "explanation": "A narrative is a sequence shaped by an idea; a diary entry is a sequence without one."
+  },
+  {
+   "id": "q2",
+   "prompt": "In academic prose, it is usually better to:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Open with the most dramatic scene"
+    },
+    {
+     "id": "b",
+     "text": "Open with a frame that tells the reader what the story is for"
+    },
+    {
+     "id": "c",
+     "text": "Open with a quotation"
+    },
+    {
+     "id": "d",
+     "text": "Open with the date"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The frame gives the reader a reason to keep reading; the scene then serves the argument."
+  },
+  {
+   "id": "q3",
+   "prompt": "Useful reflection examines:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Your feelings in detail"
+    },
+    {
+     "id": "b",
+     "text": "The assumption you held and what the evidence did to it"
+    },
+    {
+     "id": "c",
+     "text": "Other people involved"
+    },
+    {
+     "id": "d",
+     "text": "The grade"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Reflection on reasoning produces transferable knowledge; reflection on feeling alone does not."
+  },
+  {
+   "id": "q4",
+   "prompt": "Writing about a friend's private struggle in an academic essay, you should:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Use their real name for accuracy"
+    },
+    {
+     "id": "b",
+     "text": "Generalize identifiers and consider whether they would be comfortable"
+    },
+    {
+     "id": "c",
+     "text": "Change the facts to protect them"
+    },
+    {
+     "id": "d",
+     "text": "Avoid personal material entirely, always"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Generalizing and checking consent are the ethical practices; altering facts is not."
+  }
+ ]
+}

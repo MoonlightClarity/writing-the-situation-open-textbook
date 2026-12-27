@@ -1,0 +1,152 @@
+{
+ "slug": "ws01-check",
+ "type": "mc",
+ "title": "Check your understanding: the rhetorical situation",
+ "instructions": "Answer each question, then read the explanation — including for the ones you got right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "Your prompt says \"respond to the draft policy.\" What has this fixed?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The genre conventions"
+    },
+    {
+     "id": "b",
+     "text": "The purpose"
+    },
+    {
+     "id": "c",
+     "text": "The voice"
+    },
+    {
+     "id": "d",
+     "text": "The word count"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The verb of the assignment fixes the purpose: respond means engage a position, not merely announce one."
+  },
+  {
+   "id": "q2",
+   "prompt": "Which sentence states an audience properly?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"My audience is students.\""
+    },
+    {
+     "id": "b",
+     "text": "\"My audience is the student body, who already know the policy debate.\""
+    },
+    {
+     "id": "c",
+     "text": "\"My audience is whoever reads this.\""
+    },
+    {
+     "id": "d",
+     "text": "\"My audience is important.\""
+    }
+   ],
+   "answer": "b",
+   "explanation": "It names a group and states what that group already knows."
+  },
+  {
+   "id": "q3",
+   "prompt": "A memo is a genre whose promise is best described as:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entertain the reader"
+    },
+    {
+     "id": "b",
+     "text": "Inform a busy colleague quickly so a decision can be made"
+    },
+    {
+     "id": "c",
+     "text": "Prove a thesis with evidence"
+    },
+    {
+     "id": "d",
+     "text": "Record a personal narrative"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Every memo convention — subject line, request first, short paragraphs — follows from that promise."
+  },
+  {
+   "id": "q4",
+   "prompt": "Why fix the audience before writing the thesis?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Because teachers grade it"
+    },
+    {
+     "id": "b",
+     "text": "Because the audience determines what evidence must be shown and how far the claim must go"
+    },
+    {
+     "id": "c",
+     "text": "Because audience determines the word count"
+    },
+    {
+     "id": "d",
+     "text": "Because audience is the easiest element to change"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Change the reader and the argument changes with it."
+  },
+  {
+   "id": "q5",
+   "prompt": "Which is a genre convention you could actually check?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"Write interestingly.\""
+    },
+    {
+     "id": "b",
+     "text": "\"Include a subject line naming the topic and the action.\""
+    },
+    {
+     "id": "c",
+     "text": "\"Sound professional.\""
+    },
+    {
+     "id": "d",
+     "text": "\"Use good grammar.\""
+    }
+   ],
+   "answer": "b",
+   "explanation": "A convention is checkable: it can be verified as present or absent on the page."
+  },
+  {
+   "id": "q6",
+   "prompt": "The memo test says a situation memo should end with:",
+   "options": [
+    {
+     "id": "a",
+     "text": "A summary of the assignment"
+    },
+    {
+     "id": "b",
+     "text": "The specific job your writing will do"
+    },
+    {
+     "id": "c",
+     "text": "A quotation"
+    },
+    {
+     "id": "d",
+     "text": "A list of sources"
+    }
+   ],
+   "answer": "b",
+   "explanation": "A situation memo is a contract: here is what I am writing, for whom, and here is the job."
+  }
+ ]
+}

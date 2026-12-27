@@ -1,0 +1,104 @@
+{
+ "slug": "ch09-check",
+ "type": "mc",
+ "title": "Check your understanding: exposition and analysis",
+ "instructions": "Choose the best answer. After you answer, the explanation appears — read it even when you were right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "Which sentence is analysis rather than summary?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"The agency's summary counts midday trips.\""
+    },
+    {
+     "id": "b",
+     "text": "\"Because the agency counts mainly midday trips, the evening-serving stops look underused.\""
+    },
+    {
+     "id": "c",
+     "text": "\"The agency published a ridership summary.\""
+    },
+    {
+     "id": "d",
+     "text": "\"The council read the summary in March.\""
+    }
+   ],
+   "answer": "b",
+   "explanation": "It interprets what the fact means relative to the argument."
+  },
+  {
+   "id": "q2",
+   "prompt": "A comparison without a stated basis of comparison is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "A synthesis"
+    },
+    {
+     "id": "b",
+     "text": "A list of trivia"
+    },
+    {
+     "id": "c",
+     "text": "A concession"
+    },
+    {
+     "id": "d",
+     "text": "A definition"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Without a dimension — cost per rider, time of day, who uses it — the comparisons have no relationship to each other."
+  },
+  {
+   "id": "q3",
+   "prompt": "A definition paragraph should:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Begin with a dictionary wording"
+    },
+    {
+     "id": "b",
+     "text": "Extend the general meaning, then narrow it by limits and exceptions"
+    },
+    {
+     "id": "c",
+     "text": "List every example"
+    },
+    {
+     "id": "d",
+     "text": "Avoid examples"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Definitions in academic prose move from a shared sense toward the specific sense the argument needs."
+  },
+  {
+   "id": "q4",
+   "prompt": "Close reading of a passage primarily means:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Summarizing it accurately"
+    },
+    {
+     "id": "b",
+     "text": "Identifying what it does and how it produces its effect"
+    },
+    {
+     "id": "c",
+     "text": "Memorizing it"
+    },
+    {
+     "id": "d",
+     "text": "Copying it into your notes"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Analysis names the move — claiming, defining, qualifying, evoking — and explains its effect on a reader."
+  }
+ ]
+}

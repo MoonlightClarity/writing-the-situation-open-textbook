@@ -1,0 +1,133 @@
+{
+ "slug": "ws03",
+ "type": "form",
+ "title": "Argument map and outline",
+ "instructions": "Fill the claim, then one row per body part. Every row needs a reason for its position; rows without one are the gaps to fix.",
+ "fields": [
+  {
+   "id": "thesis",
+   "label": "Thesis",
+   "kind": "textarea",
+   "rows": 2,
+   "check": {
+    "minWords": 6
+   }
+  },
+  {
+   "id": "pattern",
+   "label": "Pattern of organization, and why it fits",
+   "kind": "textarea",
+   "rows": 2,
+   "check": {
+    "minWords": 6,
+    "anyOfWords": [
+     "because",
+     "since",
+     "so"
+    ]
+   }
+  },
+  {
+   "id": "p1claim",
+   "label": "Part 1 — the claim this part makes",
+   "kind": "textarea",
+   "rows": 2
+  },
+  {
+   "id": "p1why",
+   "label": "Part 1 — why it comes here",
+   "kind": "textarea",
+   "rows": 2,
+   "check": {
+    "minWords": 5
+   }
+  },
+  {
+   "id": "p1ev",
+   "label": "Part 1 — evidence",
+   "kind": "textarea",
+   "rows": 2
+  },
+  {
+   "id": "p1war",
+   "label": "Part 1 — why the evidence supports it (the warrant)",
+   "kind": "textarea",
+   "rows": 2
+  },
+  {
+   "id": "p2claim",
+   "label": "Part 2 — the claim this part makes",
+   "kind": "textarea",
+   "rows": 2
+  },
+  {
+   "id": "p2why",
+   "label": "Part 2 — why it comes here",
+   "kind": "textarea",
+   "rows": 2,
+   "check": {
+    "minWords": 5
+   }
+  },
+  {
+   "id": "p2ev",
+   "label": "Part 2 — evidence",
+   "kind": "textarea",
+   "rows": 2
+  },
+  {
+   "id": "p2war",
+   "label": "Part 2 — why the evidence supports it",
+   "kind": "textarea",
+   "rows": 2
+  },
+  {
+   "id": "p3claim",
+   "label": "Part 3 — the claim this part makes",
+   "kind": "textarea",
+   "rows": 2
+  },
+  {
+   "id": "p3why",
+   "label": "Part 3 — why it comes here",
+   "kind": "textarea",
+   "rows": 2,
+   "check": {
+    "minWords": 5
+   }
+  },
+  {
+   "id": "p3ev",
+   "label": "Part 3 — evidence",
+   "kind": "textarea",
+   "rows": 2
+  },
+  {
+   "id": "obj",
+   "label": "The strongest objection to your thesis",
+   "kind": "textarea",
+   "rows": 2,
+   "check": {
+    "minWords": 5
+   }
+  },
+  {
+   "id": "concede",
+   "label": "What you concede",
+   "kind": "textarea",
+   "rows": 2
+  },
+  {
+   "id": "rebut",
+   "label": "Your response",
+   "kind": "textarea",
+   "rows": 2
+  },
+  {
+   "id": "objwhere",
+   "label": "Where the objection appears in the essay",
+   "kind": "textarea",
+   "rows": 1
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "slug": "ws04-check",
+ "type": "mc",
+ "title": "Check your understanding: the paragraph",
+ "instructions": "Answer each question, then read the explanation — including for the ones you got right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "Which sentence is the best topic sentence for a paragraph about the cost of evening bus service?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"The agency published a cost report in March.\""
+    },
+    {
+     "id": "b",
+     "text": "\"Evening bus service costs more per rider because its riders travel at hours when fewer people board.\""
+    },
+    {
+     "id": "c",
+     "text": "\"There are many costs to bus service.\""
+    },
+    {
+     "id": "d",
+     "text": "\"Cost is an interesting topic.\""
+    }
+   ],
+   "answer": "b",
+   "explanation": "It asserts something arguable and controls what the paragraph must explain."
+  },
+  {
+   "id": "q2",
+   "prompt": "A paragraph contains three statistics and no interpretation. The best revision is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Add a fourth statistic"
+    },
+    {
+     "id": "b",
+     "text": "Add sentences that say what the statistics mean for the claim"
+    },
+    {
+     "id": "c",
+     "text": "Shorten the sentences"
+    },
+    {
+     "id": "d",
+     "text": "Add a quotation from a source"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The gap is analysis, not evidence. Adding evidence makes the paragraph heavier, not clearer."
+  },
+  {
+   "id": "q3",
+   "prompt": "Drift in a paragraph means:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sentences that are too long"
+    },
+    {
+     "id": "b",
+     "text": "A second controlling idea appears that the topic sentence does not govern"
+    },
+    {
+     "id": "c",
+     "text": "Too many transitions"
+    },
+    {
+     "id": "d",
+     "text": "An uneven rhythm"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Drift is a focus problem: either the paragraph needs splitting or one idea needs subordinating."
+  },
+  {
+   "id": "q4",
+   "prompt": "The link sentence at the end of a paragraph should:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Summarize what you just said"
+    },
+    {
+     "id": "b",
+     "text": "Carry the logic into the next idea"
+    },
+    {
+     "id": "c",
+     "text": "Introduce a quotation"
+    },
+    {
+     "id": "d",
+     "text": "Repeat the topic sentence"
+    }
+   ],
+   "answer": "b",
+   "explanation": "A link names a relationship: a consequence, a question, a contrast, or a specification."
+  },
+  {
+   "id": "q5",
+   "prompt": "If your explanation sentence could be moved to a paragraph on a different topic, the problem is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "It is too short"
+    },
+    {
+     "id": "b",
+     "text": "It is generic and not interpreting this support"
+    },
+    {
+     "id": "c",
+     "text": "It is in the wrong position"
+    },
+    {
+     "id": "d",
+     "text": "It repeats the topic sentence"
+    }
+   ],
+   "answer": "b",
+   "explanation": "A real explanation mentions the specific support it interprets."
+  },
+  {
+   "id": "q6",
+   "prompt": "Which repair is right for a paragraph with two controlling ideas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Add a transition between them"
+    },
+    {
+     "id": "b",
+     "text": "Split it into two paragraphs, or subordinate one idea to the other"
+    },
+    {
+     "id": "c",
+     "text": "Add an example"
+    },
+    {
+     "id": "d",
+     "text": "Move the topic sentence to the end"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Focus is repaired by structure, not by connecting words."
+  }
+ ]
+}

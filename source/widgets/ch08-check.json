@@ -1,0 +1,128 @@
+{
+ "slug": "ch08-check",
+ "type": "mc",
+ "title": "Check your understanding: grammar that travels",
+ "instructions": "Choose the best answer. After you answer, the explanation appears — read it even when you were right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "\"The list of required documents are on the website.\" The correct repair is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"The list of required documents are posted.\""
+    },
+    {
+     "id": "b",
+     "text": "\"The list of required documents is on the website.\""
+    },
+    {
+     "id": "c",
+     "text": "\"The lists of required documents are on the website.\""
+    },
+    {
+     "id": "d",
+     "text": "No repair is needed."
+    }
+   ],
+   "answer": "b",
+   "explanation": "The subject is list, which is singular. Cover the intervening phrase to find it."
+  },
+  {
+   "id": "q2",
+   "prompt": "\"He told the council they would restore the stop.\" The clearest repair is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"He told the council that the council would restore the stop.\""
+    },
+    {
+     "id": "b",
+     "text": "\"He told the council it would restore the stop.\""
+    },
+    {
+     "id": "c",
+     "text": "\"He told the council about the restoration of the stop.\""
+    },
+    {
+     "id": "d",
+     "text": "\"They told the council the stop would be restored.\""
+    }
+   ],
+   "answer": "a",
+   "explanation": "Repeating the noun removes the ambiguity that the pronoun created."
+  },
+  {
+   "id": "q3",
+   "prompt": "\"Walking to the bus stop, the rain soaked her.\" is a:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Misplaced modifier"
+    },
+    {
+     "id": "b",
+     "text": "Dangling modifier"
+    },
+    {
+     "id": "c",
+     "text": "Comma splice"
+    },
+    {
+     "id": "d",
+     "text": "Faulty parallelism"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The implied subject of the opening phrase is not the subject of the main clause."
+  },
+  {
+   "id": "q4",
+   "prompt": "Which sentence is punctuated correctly?",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"The survey was in March, and the vote is in April.\""
+    },
+    {
+     "id": "b",
+     "text": "\"The survey was in March and, the vote is in April.\""
+    },
+    {
+     "id": "c",
+     "text": "\"The survey was in March, the vote is in April.\""
+    },
+    {
+     "id": "d",
+     "text": "\"The survey was in March; the vote is in April.\""
+    }
+   ],
+   "answer": "d",
+   "explanation": "A semicolon joins two independent clauses. A comma alone would be a comma splice."
+  },
+  {
+   "id": "q5",
+   "prompt": "\"It was very important to note that the council approved the change.\" should be revised to:",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"It was very important to observe that the council approved the change.\""
+    },
+    {
+     "id": "b",
+     "text": "\"Crucially, the council approved the change.\""
+    },
+    {
+     "id": "c",
+     "text": "\"The council did in fact approve the change.\""
+    },
+    {
+     "id": "d",
+     "text": "\"The council, importantly, approved the change.\""
+    }
+   ],
+   "answer": "b",
+   "explanation": "The phrase is filler and the adverb weakens the adjective; a single precise word does the work."
+  }
+ ]
+}

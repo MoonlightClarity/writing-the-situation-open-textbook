@@ -1,0 +1,152 @@
+{
+ "slug": "ws08-check",
+ "type": "mc",
+ "title": "Check your understanding: research method",
+ "instructions": "Answer each question, then read the explanation — including for the ones you got right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "The correct order in a research project is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Open the database, then decide what to look for."
+    },
+    {
+     "id": "b",
+     "text": "Read the constraints, write the research question, break it into subquestions, predict source types, then search."
+    },
+    {
+     "id": "c",
+     "text": "Collect sources first and let the question emerge."
+    },
+    {
+     "id": "d",
+     "text": "Search, annotate, then read the prompt."
+    }
+   ],
+   "answer": "b",
+   "explanation": "Constraints and questions determine the search; searching without them produces keyword-shaped material."
+  },
+  {
+   "id": "q2",
+   "prompt": "A good research question is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "\"Buses in the Rookery\""
+    },
+    {
+     "id": "b",
+     "text": "\"What evidence exists that extended clinic hours would reduce missed shifts among county night nurses?\""
+    },
+    {
+     "id": "c",
+     "text": "\"Should I use more sources?\""
+    },
+    {
+     "id": "d",
+     "text": "\"Transit problems\""
+    }
+   ],
+   "answer": "b",
+   "explanation": "It is answerable by evidence, and it names what would count as an answer."
+  },
+  {
+   "id": "q3",
+   "prompt": "You should aim to collect how many candidates for an 8-to-10-entry bibliography?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Exactly 8"
+    },
+    {
+     "id": "b",
+     "text": "About 15"
+    },
+    {
+     "id": "c",
+     "text": "About 5"
+    },
+    {
+     "id": "d",
+     "text": "As many as possible"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The discarded sources teach the most, and evaluation is the skill being practiced."
+  },
+  {
+   "id": "q4",
+   "prompt": "A research note is useless for citation later if it lacks:",
+   "options": [
+    {
+     "id": "a",
+     "text": "The date you read it"
+    },
+    {
+     "id": "b",
+     "text": "The location of the passage and the exact words"
+    },
+    {
+     "id": "c",
+     "text": "Your opinion"
+    },
+    {
+     "id": "d",
+     "text": "The page number only"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Without a location and an exact quotation, you will not be able to find the passage again."
+  },
+  {
+   "id": "q5",
+   "prompt": "An annotation ends with:",
+   "options": [
+    {
+     "id": "a",
+     "text": "A summary of the source"
+    },
+    {
+     "id": "b",
+     "text": "Its limitation and its use in your essay"
+    },
+    {
+     "id": "c",
+     "text": "A rating out of five"
+    },
+    {
+     "id": "d",
+     "text": "The URL"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Parts four and five are what make an annotation useful rather than decorative."
+  },
+  {
+   "id": "q6",
+   "prompt": "Recording an unsuccessful search is worthwhile because:",
+   "options": [
+    {
+     "id": "a",
+     "text": "It proves you worked"
+    },
+    {
+     "id": "b",
+     "text": "It documents your method and shows what terms you tried"
+    },
+    {
+     "id": "c",
+     "text": "It replaces the sources"
+    },
+    {
+     "id": "d",
+     "text": "It shortens the paper"
+    }
+   ],
+   "answer": "b",
+   "explanation": "A logged failed search is evidence of method; an unlogged one looks like carelessness."
+  }
+ ]
+}

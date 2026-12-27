@@ -1,0 +1,152 @@
+{
+ "slug": "ws05-check",
+ "type": "mc",
+ "title": "Check your understanding: sentences",
+ "instructions": "Answer each question, then read the explanation, including for the ones you got right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "Which sentence has a complete main clause on both sides of the semicolon?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The survey was in March; the vote is in April."
+    },
+    {
+     "id": "b",
+     "text": "The survey was in March; which means the council decided early."
+    },
+    {
+     "id": "c",
+     "text": "Because the survey was in March; the vote is in April."
+    },
+    {
+     "id": "d",
+     "text": "The survey was in March; and the vote is in April."
+    }
+   ],
+   "answer": "a",
+   "explanation": "A semicolon joins two independent clauses with no conjunction."
+  },
+  {
+   "id": "q2",
+   "prompt": "Which repair correctly fixes the comma splice?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The stops are expensive, which is why the council cut them."
+    },
+    {
+     "id": "b",
+     "text": "The stops are expensive, and this is why the council cut them."
+    },
+    {
+     "id": "c",
+     "text": "The stops are expensive, this is why the council cut them."
+    },
+    {
+     "id": "d",
+     "text": "The stops are expensive; and this is why the council cut them."
+    }
+   ],
+   "answer": "a",
+   "explanation": "A comma plus a dependent clause works; a comma plus a coordinator would need two complete clauses."
+  },
+  {
+   "id": "q3",
+   "prompt": "A sentence beginning \"Which the committee approved\" is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "A run-on"
+    },
+    {
+     "id": "b",
+     "text": "A comma splice"
+    },
+    {
+     "id": "c",
+     "text": "A fragment"
+    },
+    {
+     "id": "d",
+     "text": "A complete sentence"
+    }
+   ],
+   "answer": "c",
+   "explanation": "It has no subject and no independent clause."
+  },
+  {
+   "id": "q4",
+   "prompt": "Which pair of sentences should NOT be combined?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Two sentences that make separate, equally important points"
+    },
+    {
+     "id": "b",
+     "text": "Two sentences where one explains the other"
+    },
+    {
+     "id": "c",
+     "text": "Two short sentences with the same rhythm"
+    },
+    {
+     "id": "d",
+     "text": "Two sentences where one causes the other"
+    }
+   ],
+   "answer": "a",
+   "explanation": "Combining independent points into one sentence loses the emphasis you wanted."
+  },
+  {
+   "id": "q5",
+   "prompt": "\"Because the council was misinformed, it approved the measure.\" is an example of:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Faulty parallelism"
+    },
+    {
+     "id": "b",
+     "text": "Subordination used to show cause"
+    },
+    {
+     "id": "c",
+     "text": "A dangling modifier"
+    },
+    {
+     "id": "d",
+     "text": "A comma splice"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The dependent clause states the cause, and the main clause carries the emphasis."
+  },
+  {
+   "id": "q6",
+   "prompt": "The best signal for a contrast between two ideas is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Furthermore"
+    },
+    {
+     "id": "b",
+     "text": "However"
+    },
+    {
+     "id": "c",
+     "text": "Accordingly"
+    },
+    {
+     "id": "d",
+     "text": "In addition"
+    }
+   ],
+   "answer": "b",
+   "explanation": "However names contrast; accordingly names consequence; the others name addition."
+  }
+ ]
+}

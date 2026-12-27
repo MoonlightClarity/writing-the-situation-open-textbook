@@ -1,0 +1,80 @@
+{
+ "slug": "ap04-annot",
+ "type": "annotate",
+ "title": "Annotate the moves in a model passage",
+ "instructions": "Click a tag, then click the sentence you want to give that tag. Press Check when you have labelled every sentence.",
+ "tags": [
+  {
+   "id": "frame",
+   "label": "Frame"
+  },
+  {
+   "id": "scene",
+   "label": "Scene"
+  },
+  {
+   "id": "turn",
+   "label": "Turn to the argument"
+  },
+  {
+   "id": "claim",
+   "label": "Claim"
+  },
+  {
+   "id": "support",
+   "label": "Support"
+  },
+  {
+   "id": "explanation",
+   "label": "Explanation"
+  },
+  {
+   "id": "concession",
+   "label": "Concession"
+  },
+  {
+   "id": "link",
+   "label": "Link"
+  }
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "text": "A nurse who works the 2 a.m. shift has one reliable way to be at work on time: a meal that keeps."
+  },
+  {
+   "id": "s2",
+   "text": "My grandmother's rice stew is that meal."
+  },
+  {
+   "id": "s3",
+   "text": "She starts it at midnight, before I leave, and it is still warm when I come back at seven the next morning."
+  },
+  {
+   "id": "s4",
+   "text": "It is also how I know the city's night childcare is thinner than its daytime childcare, because I have tried every other arrangement."
+  },
+  {
+   "id": "s5",
+   "text": "Two ride-share apps refuse to send a car to the hospital at 2 a.m., and a taxi costs more than my shift pays."
+  },
+  {
+   "id": "s6",
+   "text": "The clinic's proposed hours end at midnight, which is exactly when the need begins."
+  },
+  {
+   "id": "s7",
+   "text": "Extending the clinic by two hours and funding four overnight childcare slots would cost less than one missed shift."
+  }
+ ],
+ "key": {
+  "s1": "frame",
+  "s2": "scene",
+  "s3": "scene",
+  "s4": "turn",
+  "s5": "support",
+  "s6": "claim",
+  "s7": "link"
+ },
+ "explanation": "The frame comes first, the scene is brief, and the turn at s4 converts the personal material into the public argument that the rest of the passage develops."
+}

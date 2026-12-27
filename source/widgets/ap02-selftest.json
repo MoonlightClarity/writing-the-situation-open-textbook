@@ -1,0 +1,296 @@
+{
+ "slug": "ap02-selftest",
+ "type": "mc",
+ "title": "Grammar and punctuation self-test",
+ "instructions": "Answer each question, then read the explanation, including for the ones you got right.",
+ "questions": [
+  {
+   "id": "q1",
+   "prompt": "Choose the corrected sentence.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The list of required forms are online."
+    },
+    {
+     "id": "b",
+     "text": "The list of required forms is online."
+    },
+    {
+     "id": "c",
+     "text": "The lists of required forms is online."
+    },
+    {
+     "id": "d",
+     "text": "The list of required forms are online."
+    }
+   ],
+   "answer": "b",
+   "explanation": "The subject is list, singular. Cover the phrase between subject and verb to find it."
+  },
+  {
+   "id": "q2",
+   "prompt": "Choose the corrected sentence.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Between you and I, this was never easy."
+    },
+    {
+     "id": "b",
+     "text": "Between you and me, this was never easy."
+    },
+    {
+     "id": "c",
+     "text": "Between you and I, this were never easy."
+    },
+    {
+     "id": "d",
+     "text": "Between you and me, this was never easy."
+    }
+   ],
+   "answer": "b",
+   "explanation": "A preposition governs the objective pronoun me."
+  },
+  {
+   "id": "q3",
+   "prompt": "Choose the corrected sentence.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Each of the students have a laptop."
+    },
+    {
+     "id": "b",
+     "text": "Each of the students has a laptop."
+    },
+    {
+     "id": "c",
+     "text": "Each of the students have laptops."
+    },
+    {
+     "id": "d",
+     "text": "Each of the student have a laptop."
+    }
+   ],
+   "answer": "b",
+   "explanation": "Each is singular and takes a singular verb."
+  },
+  {
+   "id": "q4",
+   "prompt": "Choose the corrected sentence.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The committee voted on the plan after reading the memo and the members who opposed."
+    },
+    {
+     "id": "b",
+     "text": "After reading the memo and hearing from the members who opposed, the committee voted on the plan."
+    },
+    {
+     "id": "c",
+     "text": "The committee voted on the plan after reading the memo and hearing the members who opposed."
+    },
+    {
+     "id": "d",
+     "text": "After the memo was read and the members were heard, the committee voted on the plan."
+    }
+   ],
+   "answer": "b",
+   "explanation": "The modifier must attach to the committee, so it moves to the front with the subject."
+  },
+  {
+   "id": "q5",
+   "prompt": "Choose the corrected sentence.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Running for the last bus, the door closed behind her."
+    },
+    {
+     "id": "b",
+     "text": "Running for the last bus, she felt the door close behind her."
+    },
+    {
+     "id": "c",
+     "text": "Running for the last bus, the door closing behind her."
+    },
+    {
+     "id": "d",
+     "text": "The door closed behind her while running for the last bus."
+    }
+   ],
+   "answer": "b",
+   "explanation": "The implied subject of the opening phrase must be the subject of the main clause."
+  },
+  {
+   "id": "q6",
+   "prompt": "Choose the correctly punctuated sentence.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The council approved the measure in March, the survey began in January."
+    },
+    {
+     "id": "b",
+     "text": "The council approved the measure in March; the survey began in January."
+    },
+    {
+     "id": "c",
+     "text": "The council approved the measure in March the survey began in January."
+    },
+    {
+     "id": "d",
+     "text": "The council approved the measure in March, and the survey began in January."
+    }
+   ],
+   "answer": "b",
+   "explanation": "Two independent clauses need a semicolon or a coordinator, not a comma alone."
+  },
+  {
+   "id": "q7",
+   "prompt": "Choose the correctly punctuated sentence.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Her argument was that the policy failed, and therefore it was rejected."
+    },
+    {
+     "id": "b",
+     "text": "Her argument was that the policy failed; therefore, it was rejected."
+    },
+    {
+     "id": "c",
+     "text": "Her argument was that the policy failed, therefore it was rejected."
+    },
+    {
+     "id": "d",
+     "text": "Her argument was: the policy failed therefore it was rejected."
+    }
+   ],
+   "answer": "b",
+   "explanation": "A colon cannot follow the word therefore; the semicolon separates the independent clauses."
+  },
+  {
+   "id": "q8",
+   "prompt": "Choose the corrected sentence.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The council's decision was final, so the riders left."
+    },
+    {
+     "id": "b",
+     "text": "The councillors decision was final, so the riders left."
+    },
+    {
+     "id": "c",
+     "text": "The council's decisions were final, so the riders left."
+    },
+    {
+     "id": "d",
+     "text": "The council's decision were final, so the riders left."
+    }
+   ],
+   "answer": "a",
+   "explanation": "Possession takes an apostrophe before s for a singular owner."
+  },
+  {
+   "id": "q9",
+   "prompt": "Choose the sentence with parallel structure.",
+   "options": [
+    {
+     "id": "a",
+     "text": "She argued, it was persuasive, and showed the data."
+    },
+    {
+     "id": "b",
+     "text": "She argued that the proposal was persuasive and showed the data."
+    },
+    {
+     "id": "c",
+     "text": "She argued the proposal, it was persuasive, and the data showed it."
+    },
+    {
+     "id": "d",
+     "text": "She argued, was persuasive, and showed the data."
+    }
+   ],
+   "answer": "b",
+   "explanation": "Verb plus complement, then verb: the series shares a pattern."
+  },
+  {
+   "id": "q10",
+   "prompt": "Choose the best revision for clarity.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The implementation of the new policy by the district required the approval of residents."
+    },
+    {
+     "id": "b",
+     "text": "The district implemented the new policy with resident approval."
+    },
+    {
+     "id": "c",
+     "text": "The new policy was implemented by the district after approval was given."
+    },
+    {
+     "id": "d",
+     "text": "Resident approval was needed for implementation of the policy."
+    }
+   ],
+   "answer": "b",
+   "explanation": "One strong verb replaces the nominalization stack and the by-phrase."
+  },
+  {
+   "id": "q11",
+   "prompt": "Choose the sentence that matches the register of a memo to a supervisor.",
+   "options": [
+    {
+     "id": "a",
+     "text": "I am writing to inquire regarding the possibility of a schedule adjustment."
+    },
+    {
+     "id": "b",
+     "text": "I need a Wednesday close swapped for a Thursday close, beginning next month."
+    },
+    {
+     "id": "c",
+     "text": "This memo concerns the matter of my working hours."
+    },
+    {
+     "id": "d",
+     "text": "My schedule requires adjustment at this time."
+    }
+   ],
+   "answer": "b",
+   "explanation": "The ask comes first, in plain language, with no ceremonial padding."
+  },
+  {
+   "id": "q12",
+   "prompt": "Choose the correctly punctuated sentence with a nonessential phrase.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The clinic, which opens at midnight, is the only night childcare in the county."
+    },
+    {
+     "id": "b",
+     "text": "The clinic which opens at midnight is the only night childcare in the county."
+    },
+    {
+     "id": "c",
+     "text": "The clinic, which opens at midnight is the only night childcare in the county."
+    },
+    {
+     "id": "d",
+     "text": "The clinic which opens at midnight, is the only night childcare in the county."
+    }
+   ],
+   "answer": "a",
+   "explanation": "A nonessential clause is set off by a pair of commas."
+  }
+ ]
+}

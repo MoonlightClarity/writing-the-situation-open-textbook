@@ -1,0 +1,81 @@
+{
+ "slug": "ws05-combine",
+ "type": "combine",
+ "title": "Sentence-combining drill",
+ "instructions": "Type your own combination, then compare it with the model answer. A different relationship can still be correct if you can name it.",
+ "items": [
+  {
+   "id": "i1",
+   "sentences": [
+    "The survey was conducted in March.",
+    "The council votes in April."
+   ],
+   "accepted": [
+    "The survey was conducted in March, and the council votes in April.",
+    "The survey was conducted in March; the council votes in April.",
+    "Because the survey was conducted in March, the council votes in April with the results in hand."
+   ],
+   "explanation": "Contrast in time, or cause. A comma plus coordinator, a semicolon, or subordination all mark the relationship."
+  },
+  {
+   "id": "i2",
+   "sentences": [
+    "The agency counts mainly midday trips.",
+    "The evening stops look underused."
+   ],
+   "accepted": [
+    "Because the agency counts mainly midday trips, the evening stops look underused.",
+    "The agency counts mainly midday trips, so the evening stops look underused."
+   ],
+   "explanation": "Cause and effect. Subordination or a coordinator both state it; the cause is the reason for the appearance."
+  },
+  {
+   "id": "i3",
+   "sentences": [
+    "The council adopted a cost measure.",
+    "It counts riders per hour."
+   ],
+   "accepted": [
+    "The council adopted a cost measure that counts riders per hour.",
+    "The council adopted a cost measure, which counts riders per hour."
+   ],
+   "explanation": "Specification. A relative clause or a comma plus which says the second is the content of the first."
+  },
+  {
+   "id": "i4",
+   "sentences": [
+    "The route serves the Rookery neighborhood.",
+    "Most of its riders work nonstandard shifts."
+   ],
+   "accepted": [
+    "The route serves the Rookery neighborhood, where most riders work nonstandard shifts.",
+    "The route serves the Rookery neighborhood; most of its riders work nonstandard shifts."
+   ],
+   "explanation": "Addition of a second fact about the same place. A comma plus where or a semicolon both work."
+  },
+  {
+   "id": "i5",
+   "sentences": [
+    "Marcus asked for a swap.",
+    "He offered a Sunday open in exchange."
+   ],
+   "accepted": [
+    "Marcus asked for a swap, offering a Sunday open in exchange.",
+    "Marcus asked for a swap; in exchange, he offered a Sunday open."
+   ],
+   "explanation": "The second sentence specifies the terms of the first."
+  },
+  {
+   "id": "i6",
+   "sentences": [
+    "The policy confiscates phones.",
+    "The district never studied whether instruction improves."
+   ],
+   "accepted": [
+    "The policy confiscates phones, although the district never studied whether instruction improves.",
+    "Although the district never studied whether instruction improves, the policy confiscates phones."
+   ],
+   "explanation": "Concession. The counterpoint is true, and the sentence should show the tension rather than hide it."
+  }
+ ]
+}
